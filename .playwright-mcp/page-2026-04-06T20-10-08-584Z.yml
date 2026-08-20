@@ -1,0 +1,501 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Tashkilotchilar" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Xizmatlar" [ref=e8] [cursor=pointer]:
+          - /url: /uz/services
+        - link "Blog" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Tilni almashtirish" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: uz
+        - button "Sevimlilar" [ref=e16] [cursor=pointer]:
+          - img [ref=e17]
+        - link "+998 99 446 80 80" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e20]
+          - generic [ref=e22]: +998 99 446 80 80
+  - generic [ref=e24]:
+    - heading "Toshkentdagi tadbir joylari" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - button "Tavsiya etilgan" [ref=e28] [cursor=pointer]
+        - button "Avval arzon" [ref=e29] [cursor=pointer]
+        - button "Avval qimmat" [ref=e30] [cursor=pointer]
+        - button "Reyting bo‘yicha" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - button "Xarita" [ref=e33] [cursor=pointer]:
+          - img [ref=e34]
+          - text: Xarita
+        - button "Ro‘yxat" [ref=e36] [cursor=pointer]:
+          - img [ref=e37]
+          - text: Ro‘yxat
+  - generic [ref=e42]:
+    - complementary [ref=e43]:
+      - generic [ref=e44]:
+        - button "Kategoriya" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: Kategoriya
+          - img [ref=e47]
+        - generic [ref=e50]:
+          - button "Auditoriya" [ref=e51] [cursor=pointer]
+          - button "Muzokara xonasi" [ref=e52] [cursor=pointer]
+          - button "Sinfxona" [ref=e53] [cursor=pointer]
+      - generic [ref=e54]:
+        - button "Tadbir turi" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: Tadbir turi
+          - img [ref=e57]
+        - generic [ref=e60]:
+          - button "Konferensiya" [ref=e61] [cursor=pointer]
+          - button "Korporativ" [ref=e62] [cursor=pointer]
+          - button "Prezentatsiya" [ref=e63] [cursor=pointer]
+          - button "Tug'ilgan kun" [ref=e64] [cursor=pointer]
+          - button "Workshop" [ref=e65] [cursor=pointer]
+          - button "Корпоратив" [ref=e66] [cursor=pointer]
+      - generic [ref=e67]:
+        - button "Sig‘imi" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: Sig‘imi
+          - img [ref=e70]
+        - generic [ref=e72]:
+          - button "50 gacha" [ref=e73] [cursor=pointer]
+          - button "50–100" [ref=e74] [cursor=pointer]
+          - button "100–200" [ref=e75] [cursor=pointer]
+          - button "200–500" [ref=e76] [cursor=pointer]
+          - button "500+" [ref=e77] [cursor=pointer]
+      - generic [ref=e78]:
+        - button "Qulayliklar" [ref=e79] [cursor=pointer]:
+          - generic [ref=e80]: Qulayliklar
+          - img [ref=e81]
+        - generic [ref=e83]:
+          - button "Avtoturargoh" [ref=e84] [cursor=pointer]
+          - button "Daftar" [ref=e85] [cursor=pointer]
+          - button "Flipchart" [ref=e86] [cursor=pointer]
+          - button "Kofe breyk maydoni" [ref=e87] [cursor=pointer]
+          - button "Kolonka" [ref=e88] [cursor=pointer]
+          - button "Kompyuter" [ref=e89] [cursor=pointer]
+          - button "Konditsioner" [ref=e90] [cursor=pointer]
+          - button "LED ekran" [ref=e91] [cursor=pointer]
+          - button "Mikrofon" [ref=e92] [cursor=pointer]
+          - button "Oq doska" [ref=e93] [cursor=pointer]
+          - button "Proyektor" [ref=e94] [cursor=pointer]
+          - button "remove" [ref=e95] [cursor=pointer]
+          - button "Ruchka" [ref=e96] [cursor=pointer]
+          - button "Sahna" [ref=e97] [cursor=pointer]
+          - button "Suv" [ref=e98] [cursor=pointer]
+          - button "Wi-Fi" [ref=e99] [cursor=pointer]
+      - generic [ref=e100]:
+        - button "Interyer uslubi" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Interyer uslubi
+          - img [ref=e103]
+        - generic [ref=e105]:
+          - button "Klassik" [ref=e106] [cursor=pointer]
+          - button "Premium" [ref=e107] [cursor=pointer]
+          - button "Modern" [ref=e108] [cursor=pointer]
+          - button "Sharqona" [ref=e109] [cursor=pointer]
+          - button "Minimal" [ref=e110] [cursor=pointer]
+    - main [ref=e111]:
+      - generic [ref=e112]:
+        - link "Event Zone Premium (EM200) 1 Event Zone Premium (EM200) 2 Event Zone Premium (EM200) 3 Event Zone Premium (EM200) 4 Event Zone Premium (EM200) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Event Zone Premium (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 177 m² · 200 kishi 1 700 000 so'm / soat" [ref=e113] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-premium-em200-23
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - img "Event Zone Premium (EM200) 1" [ref=e117]
+              - img "Event Zone Premium (EM200) 2" [ref=e119]
+              - img "Event Zone Premium (EM200) 3" [ref=e121]
+              - img "Event Zone Premium (EM200) 4" [ref=e123]
+              - img "Event Zone Premium (EM200) 5" [ref=e125]
+            - button "Oldingi rasm" [ref=e126]:
+              - img [ref=e127]
+            - button "Keyingi rasm" [ref=e129]:
+              - img [ref=e130]
+            - button "Sevimlilarga qo'shish" [ref=e138]:
+              - img [ref=e139]
+          - generic [ref=e141]:
+            - heading "Event Zone Premium (EM200)" [level=3] [ref=e142]
+            - generic [ref=e143]:
+              - img [ref=e144]
+              - generic [ref=e147]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e148]:
+              - img [ref=e149]
+              - text: 177 m²
+              - generic [ref=e154]: ·
+              - img [ref=e155]
+              - text: 200 kishi
+            - generic [ref=e160]:
+              - generic [ref=e161]:
+                - generic [ref=e162]: 1 700 000
+                - generic [ref=e163]: so'm / soat
+              - img [ref=e164]
+        - link "Seminar Room (EM25) 1 Seminar Room (EM25) 2 Seminar Room (EM25) 3 Seminar Room (EM25) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Seminar Room (EM25) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 55 m² · 25 kishi 300 000 so'm / soat" [ref=e166] [cursor=pointer]:
+          - /url: /uz/joylar/seminar-room-em25-25
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - img "Seminar Room (EM25) 1" [ref=e170]
+              - img "Seminar Room (EM25) 2" [ref=e172]
+              - img "Seminar Room (EM25) 3" [ref=e174]
+              - img "Seminar Room (EM25) 4" [ref=e176]
+            - button "Oldingi rasm" [ref=e177]:
+              - img [ref=e178]
+            - button "Keyingi rasm" [ref=e180]:
+              - img [ref=e181]
+            - button "Sevimlilarga qo'shish" [ref=e188]:
+              - img [ref=e189]
+          - generic [ref=e191]:
+            - heading "Seminar Room (EM25)" [level=3] [ref=e192]
+            - generic [ref=e193]:
+              - img [ref=e194]
+              - generic [ref=e197]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e198]:
+              - img [ref=e199]
+              - text: 55 m²
+              - generic [ref=e204]: ·
+              - img [ref=e205]
+              - text: 25 kishi
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - generic [ref=e212]: 300 000
+                - generic [ref=e213]: so'm / soat
+              - img [ref=e214]
+        - link "Event Zone (EM250) 1 Event Zone (EM250) 2 Event Zone (EM250) 3 Event Zone (EM250) 4 Event Zone (EM250) 5 Event Zone (EM250) 6 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Event Zone (EM250) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 210 m² · 250 kishi 1 300 000 so'm / soat" [ref=e216] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-em250-26
+          - generic [ref=e217]:
+            - generic [ref=e218]:
+              - img "Event Zone (EM250) 1" [ref=e220]
+              - img "Event Zone (EM250) 2" [ref=e222]
+              - img "Event Zone (EM250) 3" [ref=e224]
+              - img "Event Zone (EM250) 4" [ref=e226]
+              - img "Event Zone (EM250) 5" [ref=e228]
+              - img "Event Zone (EM250) 6" [ref=e230]
+            - button "Oldingi rasm" [ref=e231]:
+              - img [ref=e232]
+            - button "Keyingi rasm" [ref=e234]:
+              - img [ref=e235]
+            - button "Sevimlilarga qo'shish" [ref=e243]:
+              - img [ref=e244]
+          - generic [ref=e246]:
+            - heading "Event Zone (EM250)" [level=3] [ref=e247]
+            - generic [ref=e248]:
+              - img [ref=e249]
+              - generic [ref=e252]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e253]:
+              - img [ref=e254]
+              - text: 210 m²
+              - generic [ref=e259]: ·
+              - img [ref=e260]
+              - text: 250 kishi
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - generic [ref=e267]: 1 300 000
+                - generic [ref=e268]: so'm / soat
+              - img [ref=e269]
+        - link "Reklama https://getspace.uz/ Tadbiringizni to'liq o'tkazib beramiz! Biz korporativ tadbirlar, konferensiyalar yoki bayramlarni noldan boshlab tashkil qilamiz. Narxini bilish" [ref=e272] [cursor=pointer]:
+          - /url: https://getspace.uz/
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - generic [ref=e278]:
+                - generic [ref=e279]: Reklama
+                - generic [ref=e281]: https://getspace.uz/
+              - heading "Tadbiringizni to'liq o'tkazib beramiz!" [level=3] [ref=e282]
+              - paragraph [ref=e283]: Biz korporativ tadbirlar, konferensiyalar yoki bayramlarni noldan boshlab tashkil qilamiz.
+            - generic [ref=e284]:
+              - text: Narxini bilish
+              - img [ref=e285]
+        - link "Event Zone VIP (EM200) 1 Event Zone VIP (EM200) 2 Event Zone VIP (EM200) 3 Event Zone VIP (EM200) 4 Event Zone VIP (EM200) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Event Zone VIP (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 185 m² · 200 kishi 1 200 000 so'm / soat" [ref=e287] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-vip-em200-27
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - img "Event Zone VIP (EM200) 1" [ref=e291]
+              - img "Event Zone VIP (EM200) 2" [ref=e293]
+              - img "Event Zone VIP (EM200) 3" [ref=e295]
+              - img "Event Zone VIP (EM200) 4" [ref=e297]
+              - img "Event Zone VIP (EM200) 5" [ref=e299]
+            - button "Oldingi rasm" [ref=e300]:
+              - img [ref=e301]
+            - button "Keyingi rasm" [ref=e303]:
+              - img [ref=e304]
+            - button "Sevimlilarga qo'shish" [ref=e312]:
+              - img [ref=e313]
+          - generic [ref=e315]:
+            - heading "Event Zone VIP (EM200)" [level=3] [ref=e316]
+            - generic [ref=e317]:
+              - img [ref=e318]
+              - generic [ref=e321]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e322]:
+              - img [ref=e323]
+              - text: 185 m²
+              - generic [ref=e328]: ·
+              - img [ref=e329]
+              - text: 200 kishi
+            - generic [ref=e334]:
+              - generic [ref=e335]:
+                - generic [ref=e336]: 1 200 000
+                - generic [ref=e337]: so'm / soat
+              - img [ref=e338]
+        - link "Conference Zone (EM80) 1 Conference Zone (EM80) 2 Conference Zone (EM80) 3 Conference Zone (EM80) 4 Conference Zone (EM80) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Zone (EM80) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 140 m² · 80 kishi 700 000 so'm / soat" [ref=e340] [cursor=pointer]:
+          - /url: /uz/joylar/conference-zone-em80-29
+          - generic [ref=e341]:
+            - generic [ref=e342]:
+              - img "Conference Zone (EM80) 1" [ref=e344]
+              - img "Conference Zone (EM80) 2" [ref=e346]
+              - img "Conference Zone (EM80) 3" [ref=e348]
+              - img "Conference Zone (EM80) 4" [ref=e350]
+              - img "Conference Zone (EM80) 5" [ref=e352]
+            - button "Oldingi rasm" [ref=e353]:
+              - img [ref=e354]
+            - button "Keyingi rasm" [ref=e356]:
+              - img [ref=e357]
+            - button "Sevimlilarga qo'shish" [ref=e365]:
+              - img [ref=e366]
+          - generic [ref=e368]:
+            - heading "Conference Zone (EM80)" [level=3] [ref=e369]
+            - generic [ref=e370]:
+              - img [ref=e371]
+              - generic [ref=e374]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e375]:
+              - img [ref=e376]
+              - text: 140 m²
+              - generic [ref=e381]: ·
+              - img [ref=e382]
+              - text: 80 kishi
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - generic [ref=e389]: 700 000
+                - generic [ref=e390]: so'm / soat
+              - img [ref=e391]
+        - link "Lecture Room (EM120) 1 Lecture Room (EM120) 2 Lecture Room (EM120) 3 Lecture Room (EM120) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Lecture Room (EM120) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3 150 m² · 120 kishi 700 000 so'm / soat" [ref=e393] [cursor=pointer]:
+          - /url: /uz/joylar/lecture-room-em120-30
+          - generic [ref=e394]:
+            - generic [ref=e395]:
+              - img "Lecture Room (EM120) 1" [ref=e397]
+              - img "Lecture Room (EM120) 2" [ref=e399]
+              - img "Lecture Room (EM120) 3" [ref=e401]
+              - img "Lecture Room (EM120) 4" [ref=e403]
+            - button "Oldingi rasm" [ref=e404]:
+              - img [ref=e405]
+            - button "Keyingi rasm" [ref=e407]:
+              - img [ref=e408]
+            - button "Sevimlilarga qo'shish" [ref=e415]:
+              - img [ref=e416]
+          - generic [ref=e418]:
+            - heading "Lecture Room (EM120)" [level=3] [ref=e419]
+            - generic [ref=e420]:
+              - img [ref=e421]
+              - generic [ref=e424]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3
+            - generic [ref=e425]:
+              - img [ref=e426]
+              - text: 150 m²
+              - generic [ref=e431]: ·
+              - img [ref=e432]
+              - text: 120 kishi
+            - generic [ref=e437]:
+              - generic [ref=e438]:
+                - generic [ref=e439]: 700 000
+                - generic [ref=e440]: so'm / soat
+              - img [ref=e441]
+        - link "Teaching Room (EM100) 1 Teaching Room (EM100) 2 Teaching Room (EM100) 3 Teaching Room (EM100) 4 Teaching Room (EM100) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Teaching Room (EM100) Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24 145 m² · 100 kishi 700 000 so'm / soat" [ref=e443] [cursor=pointer]:
+          - /url: /uz/joylar/teaching-room-em100-31
+          - generic [ref=e444]:
+            - generic [ref=e445]:
+              - img "Teaching Room (EM100) 1" [ref=e447]
+              - img "Teaching Room (EM100) 2" [ref=e449]
+              - img "Teaching Room (EM100) 3" [ref=e451]
+              - img "Teaching Room (EM100) 4" [ref=e453]
+              - img "Teaching Room (EM100) 5" [ref=e455]
+            - button "Oldingi rasm" [ref=e456]:
+              - img [ref=e457]
+            - button "Keyingi rasm" [ref=e459]:
+              - img [ref=e460]
+            - button "Sevimlilarga qo'shish" [ref=e468]:
+              - img [ref=e469]
+          - generic [ref=e471]:
+            - heading "Teaching Room (EM100)" [level=3] [ref=e472]
+            - generic [ref=e473]:
+              - img [ref=e474]
+              - generic [ref=e477]: Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24
+            - generic [ref=e478]:
+              - img [ref=e479]
+              - text: 145 m²
+              - generic [ref=e484]: ·
+              - img [ref=e485]
+              - text: 100 kishi
+            - generic [ref=e490]:
+              - generic [ref=e491]:
+                - generic [ref=e492]: 700 000
+                - generic [ref=e493]: so'm / soat
+              - img [ref=e494]
+        - link "Classroom (EM30) 1 Classroom (EM30) 2 Classroom (EM30) 3 Classroom (EM30) 4 Classroom (EM30) 5 Classroom (EM30) 6 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Classroom (EM30) Toshkent sh., Chilonzor tumani, Bunyodkor shoh ko'chasi, 3 uy 55 m² · 30 kishi 300 000 so'm / soat" [ref=e496] [cursor=pointer]:
+          - /url: /uz/joylar/classroom-em30
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - img "Classroom (EM30) 1" [ref=e500]
+              - img "Classroom (EM30) 2" [ref=e502]
+              - img "Classroom (EM30) 3" [ref=e504]
+              - img "Classroom (EM30) 4" [ref=e506]
+              - img "Classroom (EM30) 5" [ref=e508]
+              - img "Classroom (EM30) 6" [ref=e510]
+            - button "Oldingi rasm" [ref=e511]:
+              - img [ref=e512]
+            - button "Keyingi rasm" [ref=e514]:
+              - img [ref=e515]
+            - button "Sevimlilarga qo'shish" [ref=e523]:
+              - img [ref=e524]
+          - generic [ref=e526]:
+            - heading "Classroom (EM30)" [level=3] [ref=e527]
+            - generic [ref=e528]:
+              - img [ref=e529]
+              - generic [ref=e532]: Toshkent sh., Chilonzor tumani, Bunyodkor shoh ko'chasi, 3 uy
+            - generic [ref=e533]:
+              - img [ref=e534]
+              - text: 55 m²
+              - generic [ref=e539]: ·
+              - img [ref=e540]
+              - text: 30 kishi
+            - generic [ref=e545]:
+              - generic [ref=e546]:
+                - generic [ref=e547]: 300 000
+                - generic [ref=e548]: so'm / soat
+              - img [ref=e549]
+        - link "Training Room (EM48) 1 Training Room (EM48) 2 Training Room (EM48) 3 Training Room (EM48) 4 Training Room (EM48) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Training Room (EM48) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 100 m² · 48 kishi 500 000 so'm / soat" [ref=e551] [cursor=pointer]:
+          - /url: /uz/joylar/training-room-em48-33
+          - generic [ref=e552]:
+            - generic [ref=e553]:
+              - img "Training Room (EM48) 1" [ref=e555]
+              - img "Training Room (EM48) 2" [ref=e557]
+              - img "Training Room (EM48) 3" [ref=e559]
+              - img "Training Room (EM48) 4" [ref=e561]
+              - img "Training Room (EM48) 5" [ref=e563]
+            - button "Oldingi rasm" [ref=e564]:
+              - img [ref=e565]
+            - button "Keyingi rasm" [ref=e567]:
+              - img [ref=e568]
+            - button "Sevimlilarga qo'shish" [ref=e576]:
+              - img [ref=e577]
+          - generic [ref=e579]:
+            - heading "Training Room (EM48)" [level=3] [ref=e580]
+            - generic [ref=e581]:
+              - img [ref=e582]
+              - generic [ref=e585]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e586]:
+              - img [ref=e587]
+              - text: 100 m²
+              - generic [ref=e592]: ·
+              - img [ref=e593]
+              - text: 48 kishi
+            - generic [ref=e598]:
+              - generic [ref=e599]:
+                - generic [ref=e600]: 500 000
+                - generic [ref=e601]: so'm / soat
+              - img [ref=e602]
+      - navigation "Sahifalash" [ref=e605]:
+        - generic [ref=e606]:
+          - button "Oldingi sahifa" [disabled] [ref=e607]:
+            - img [ref=e608]
+            - generic [ref=e610]: Oldingi
+          - button "Sahifa 1" [ref=e611] [cursor=pointer]: "1"
+          - button "Sahifa 2" [ref=e612] [cursor=pointer]: "2"
+          - button "Sahifa 3" [ref=e613] [cursor=pointer]: "3"
+          - button "Sahifa 4" [ref=e614] [cursor=pointer]: "4"
+          - button "Keyingi sahifa" [ref=e615] [cursor=pointer]:
+            - generic [ref=e616]: Keyingi
+            - img [ref=e617]
+  - contentinfo [ref=e619]:
+    - generic:
+      - img
+    - generic [ref=e620]:
+      - generic [ref=e621]:
+        - link "getspace" [ref=e622] [cursor=pointer]:
+          - /url: /uz
+        - paragraph [ref=e623]: Toshkentda tadbir joylarini topish va bron qilish platformasi. 200 dan ortiq tekshirilgan joylar.
+        - generic [ref=e624]:
+          - link "hello@getspace.uz" [ref=e625] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e627] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e628]:
+        - generic [ref=e629]:
+          - heading "Joylar" [level=4] [ref=e630]
+          - generic [ref=e631]:
+            - link "Banket zallari" [ref=e632] [cursor=pointer]:
+              - /url: "#"
+            - link "Loftlar" [ref=e633] [cursor=pointer]:
+              - /url: "#"
+            - link "Terrasalar" [ref=e634] [cursor=pointer]:
+              - /url: "#"
+            - link "Konferensiya zallari" [ref=e635] [cursor=pointer]:
+              - /url: "#"
+            - link "Fotostudiyalar" [ref=e636] [cursor=pointer]:
+              - /url: "#"
+            - link "Bog'lar" [ref=e637] [cursor=pointer]:
+              - /url: "#"
+            - link "Restoranlar" [ref=e638] [cursor=pointer]:
+              - /url: "#"
+            - link "Kovorkinglar" [ref=e639] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e640]:
+          - heading "Kompaniya" [level=4] [ref=e641]
+          - list [ref=e642]:
+            - listitem [ref=e643]:
+              - link "Biz haqimizda" [ref=e644] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e645]:
+              - link "Blog" [ref=e646] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e647]:
+              - link "Hamkorlarga" [ref=e648] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e649]:
+              - link "Reklama" [ref=e650] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e651]:
+          - heading "Qo'llab-quvvatlash" [level=4] [ref=e652]
+          - list [ref=e653]:
+            - listitem [ref=e654]:
+              - link "Yordam" [ref=e655] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e656]:
+              - link "Kontaktlar" [ref=e657] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e658]:
+              - link "Shartlar" [ref=e659] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e660]:
+              - link "Maxfiylik" [ref=e661] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e663]:
+      - generic [ref=e664]:
+        - generic [ref=e665]: © 2026 getspace.uz
+        - generic [ref=e667]: Toshkent, O'zbekiston
+      - generic [ref=e668]:
+        - link "Telegram" [ref=e669] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e670]
+        - link "Instagram" [ref=e672] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e673]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+        - generic:
+          - generic: getspace
+          - generic: AI yordamchi · onlayn
+        - button "Chatni yopish":
+          - img
+      - generic:
+        - generic:
+          - generic: Chat yuklanmoqda...
+      - generic:
+        - textbox "Xabar yozing…"
+        - button "Yuborish" [disabled]:
+          - img
+  - button "Chatni ochish" [ref=e676] [cursor=pointer]:
+    - img [ref=e677]
+  - alert [ref=e679]

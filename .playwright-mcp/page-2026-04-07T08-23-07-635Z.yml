@@ -1,0 +1,499 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /ru
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Организаторы" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Услуги" [ref=e8] [cursor=pointer]:
+          - /url: /ru/services
+        - link "Блог" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Сменить язык" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: ru
+        - button "Избранное" [ref=e16] [cursor=pointer]:
+          - img [ref=e17]
+        - link "+998 99 446 80 80" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e20]
+          - generic [ref=e22]: +998 99 446 80 80
+  - generic [ref=e24]:
+    - heading "Площадки в Ташкенте" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - button "Рекомендуемые" [ref=e28] [cursor=pointer]
+        - button "Сначала дешёвые" [ref=e29] [cursor=pointer]
+        - button "Сначала дорогие" [ref=e30] [cursor=pointer]
+        - button "По рейтингу" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - button "Карта" [ref=e33] [cursor=pointer]:
+          - img [ref=e34]
+          - text: Карта
+        - button "Список" [ref=e36] [cursor=pointer]:
+          - img [ref=e37]
+          - text: Список
+  - generic [ref=e42]:
+    - complementary [ref=e43]:
+      - generic [ref=e44]:
+        - button "Категория" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: Категория
+          - img [ref=e47]
+        - generic [ref=e50]:
+          - button "Auditoriya" [ref=e51] [cursor=pointer]
+          - button "Muzokara xonasi" [ref=e52] [cursor=pointer]
+          - button "Sinfxona" [ref=e53] [cursor=pointer]
+      - generic [ref=e54]:
+        - button "Тип события" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: Тип события
+          - img [ref=e57]
+        - generic [ref=e60]:
+          - button "Воркшоп" [ref=e61] [cursor=pointer]
+          - button "Конференция" [ref=e62] [cursor=pointer]
+          - button "Корпоратив" [ref=e63] [cursor=pointer]
+          - button "Презентация" [ref=e64] [cursor=pointer]
+      - generic [ref=e65]:
+        - button "Вместимость" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: Вместимость
+          - img [ref=e68]
+        - generic [ref=e70]:
+          - button "До 50" [ref=e71] [cursor=pointer]
+          - button "50–100" [ref=e72] [cursor=pointer]
+          - button "100–200" [ref=e73] [cursor=pointer]
+          - button "200–500" [ref=e74] [cursor=pointer]
+          - button "500+" [ref=e75] [cursor=pointer]
+      - generic [ref=e76]:
+        - button "Удобства" [ref=e77] [cursor=pointer]:
+          - generic [ref=e78]: Удобства
+          - img [ref=e79]
+        - generic [ref=e81]:
+          - button "Flipchart" [ref=e82] [cursor=pointer]
+          - button "Kofe breyk maydoni" [ref=e83] [cursor=pointer]
+          - button "Konditsioner" [ref=e84] [cursor=pointer]
+          - button "LED ekran" [ref=e85] [cursor=pointer]
+          - button "Oq doska" [ref=e86] [cursor=pointer]
+          - button "Proyektor" [ref=e87] [cursor=pointer]
+          - button "remove" [ref=e88] [cursor=pointer]
+          - button "Sahna" [ref=e89] [cursor=pointer]
+          - button "Wi-Fi" [ref=e90] [cursor=pointer]
+          - button "Блокнот" [ref=e91] [cursor=pointer]
+          - button "Вода" [ref=e92] [cursor=pointer]
+          - button "Колонка" [ref=e93] [cursor=pointer]
+          - button "Компьютер" [ref=e94] [cursor=pointer]
+          - button "Микрофон" [ref=e95] [cursor=pointer]
+          - button "Парковка" [ref=e96] [cursor=pointer]
+          - button "Ручка" [ref=e97] [cursor=pointer]
+      - generic [ref=e98]:
+        - button "Стиль интерьера" [ref=e99] [cursor=pointer]:
+          - generic [ref=e100]: Стиль интерьера
+          - img [ref=e101]
+        - generic [ref=e103]:
+          - button "Классика" [ref=e104] [cursor=pointer]
+          - button "Премиум" [ref=e105] [cursor=pointer]
+          - button "Современный" [ref=e106] [cursor=pointer]
+          - button "Восточный" [ref=e107] [cursor=pointer]
+          - button "Минимализм" [ref=e108] [cursor=pointer]
+    - main [ref=e109]:
+      - generic [ref=e110]:
+        - link "Event Zone Premium (EM200) 1 Event Zone Premium (EM200) 2 Event Zone Premium (EM200) 3 Event Zone Premium (EM200) 4 Event Zone Premium (EM200) 5 Предыдущее фото Следующее фото Добавить в избранное Event Zone Premium (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 177 м² · 200 чел. 1 700 000 сум / час" [ref=e111] [cursor=pointer]:
+          - /url: /ru/joylar/event-zone-premium-em200-23
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - img "Event Zone Premium (EM200) 1" [ref=e115]
+              - img "Event Zone Premium (EM200) 2" [ref=e117]
+              - img "Event Zone Premium (EM200) 3" [ref=e119]
+              - img "Event Zone Premium (EM200) 4" [ref=e121]
+              - img "Event Zone Premium (EM200) 5" [ref=e123]
+            - button "Предыдущее фото" [ref=e124]:
+              - img [ref=e125]
+            - button "Следующее фото" [ref=e127]:
+              - img [ref=e128]
+            - button "Добавить в избранное" [ref=e136]:
+              - img [ref=e137]
+          - generic [ref=e139]:
+            - heading "Event Zone Premium (EM200)" [level=3] [ref=e140]
+            - generic [ref=e141]:
+              - img [ref=e142]
+              - generic [ref=e145]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e146]:
+              - img [ref=e147]
+              - text: 177 м²
+              - generic [ref=e152]: ·
+              - img [ref=e153]
+              - text: 200 чел.
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - generic [ref=e160]: 1 700 000
+                - generic [ref=e161]: сум / час
+              - img [ref=e162]
+        - link "Seminar Room (EM25) 1 Seminar Room (EM25) 2 Seminar Room (EM25) 3 Seminar Room (EM25) 4 Предыдущее фото Следующее фото Добавить в избранное Seminar Room (EM25) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 55 м² · 25 чел. 300 000 сум / час" [ref=e164] [cursor=pointer]:
+          - /url: /ru/joylar/seminar-room-em25-25
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - img "Seminar Room (EM25) 1" [ref=e168]
+              - img "Seminar Room (EM25) 2" [ref=e170]
+              - img "Seminar Room (EM25) 3" [ref=e172]
+              - img "Seminar Room (EM25) 4" [ref=e174]
+            - button "Предыдущее фото" [ref=e175]:
+              - img [ref=e176]
+            - button "Следующее фото" [ref=e178]:
+              - img [ref=e179]
+            - button "Добавить в избранное" [ref=e186]:
+              - img [ref=e187]
+          - generic [ref=e189]:
+            - heading "Seminar Room (EM25)" [level=3] [ref=e190]
+            - generic [ref=e191]:
+              - img [ref=e192]
+              - generic [ref=e195]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e196]:
+              - img [ref=e197]
+              - text: 55 м²
+              - generic [ref=e202]: ·
+              - img [ref=e203]
+              - text: 25 чел.
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]: 300 000
+                - generic [ref=e211]: сум / час
+              - img [ref=e212]
+        - link "Event Zone (EM250) 1 Event Zone (EM250) 2 Event Zone (EM250) 3 Event Zone (EM250) 4 Event Zone (EM250) 5 Event Zone (EM250) 6 Предыдущее фото Следующее фото Добавить в избранное Event Zone (EM250) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 210 м² · 250 чел. 1 300 000 сум / час" [ref=e214] [cursor=pointer]:
+          - /url: /ru/joylar/event-zone-em250-26
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - img "Event Zone (EM250) 1" [ref=e218]
+              - img "Event Zone (EM250) 2" [ref=e220]
+              - img "Event Zone (EM250) 3" [ref=e222]
+              - img "Event Zone (EM250) 4" [ref=e224]
+              - img "Event Zone (EM250) 5" [ref=e226]
+              - img "Event Zone (EM250) 6" [ref=e228]
+            - button "Предыдущее фото" [ref=e229]:
+              - img [ref=e230]
+            - button "Следующее фото" [ref=e232]:
+              - img [ref=e233]
+            - button "Добавить в избранное" [ref=e241]:
+              - img [ref=e242]
+          - generic [ref=e244]:
+            - heading "Event Zone (EM250)" [level=3] [ref=e245]
+            - generic [ref=e246]:
+              - img [ref=e247]
+              - generic [ref=e250]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e251]:
+              - img [ref=e252]
+              - text: 210 м²
+              - generic [ref=e257]: ·
+              - img [ref=e258]
+              - text: 250 чел.
+            - generic [ref=e263]:
+              - generic [ref=e264]:
+                - generic [ref=e265]: 1 300 000
+                - generic [ref=e266]: сум / час
+              - img [ref=e267]
+        - link "Реклама https://getspace.uz/ Проведём ваше мероприятие! Организуем корпоратив, конференцию или праздник с нуля. Узнать стоимость" [ref=e270] [cursor=pointer]:
+          - /url: https://getspace.uz/
+          - generic [ref=e274]:
+            - generic [ref=e275]:
+              - generic [ref=e276]:
+                - generic [ref=e277]: Реклама
+                - generic [ref=e279]: https://getspace.uz/
+              - heading "Проведём ваше мероприятие!" [level=3] [ref=e280]
+              - paragraph [ref=e281]: Организуем корпоратив, конференцию или праздник с нуля.
+            - generic [ref=e282]:
+              - text: Узнать стоимость
+              - img [ref=e283]
+        - link "Event Zone VIP (EM200) 1 Event Zone VIP (EM200) 2 Event Zone VIP (EM200) 3 Event Zone VIP (EM200) 4 Event Zone VIP (EM200) 5 Предыдущее фото Следующее фото Добавить в избранное Event Zone VIP (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 185 м² · 200 чел. 1 200 000 сум / час" [ref=e285] [cursor=pointer]:
+          - /url: /ru/joylar/event-zone-vip-em200-27
+          - generic [ref=e286]:
+            - generic [ref=e287]:
+              - img "Event Zone VIP (EM200) 1" [ref=e289]
+              - img "Event Zone VIP (EM200) 2" [ref=e291]
+              - img "Event Zone VIP (EM200) 3" [ref=e293]
+              - img "Event Zone VIP (EM200) 4" [ref=e295]
+              - img "Event Zone VIP (EM200) 5" [ref=e297]
+            - button "Предыдущее фото" [ref=e298]:
+              - img [ref=e299]
+            - button "Следующее фото" [ref=e301]:
+              - img [ref=e302]
+            - button "Добавить в избранное" [ref=e310]:
+              - img [ref=e311]
+          - generic [ref=e313]:
+            - heading "Event Zone VIP (EM200)" [level=3] [ref=e314]
+            - generic [ref=e315]:
+              - img [ref=e316]
+              - generic [ref=e319]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e320]:
+              - img [ref=e321]
+              - text: 185 м²
+              - generic [ref=e326]: ·
+              - img [ref=e327]
+              - text: 200 чел.
+            - generic [ref=e332]:
+              - generic [ref=e333]:
+                - generic [ref=e334]: 1 200 000
+                - generic [ref=e335]: сум / час
+              - img [ref=e336]
+        - link "Conference Zone (EM80) 1 Conference Zone (EM80) 2 Conference Zone (EM80) 3 Conference Zone (EM80) 4 Conference Zone (EM80) 5 Предыдущее фото Следующее фото Добавить в избранное Conference Zone (EM80) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 140 м² · 80 чел. 700 000 сум / час" [ref=e338] [cursor=pointer]:
+          - /url: /ru/joylar/conference-zone-em80-29
+          - generic [ref=e339]:
+            - generic [ref=e340]:
+              - img "Conference Zone (EM80) 1" [ref=e342]
+              - img "Conference Zone (EM80) 2" [ref=e344]
+              - img "Conference Zone (EM80) 3" [ref=e346]
+              - img "Conference Zone (EM80) 4" [ref=e348]
+              - img "Conference Zone (EM80) 5" [ref=e350]
+            - button "Предыдущее фото" [ref=e351]:
+              - img [ref=e352]
+            - button "Следующее фото" [ref=e354]:
+              - img [ref=e355]
+            - button "Добавить в избранное" [ref=e363]:
+              - img [ref=e364]
+          - generic [ref=e366]:
+            - heading "Conference Zone (EM80)" [level=3] [ref=e367]
+            - generic [ref=e368]:
+              - img [ref=e369]
+              - generic [ref=e372]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e373]:
+              - img [ref=e374]
+              - text: 140 м²
+              - generic [ref=e379]: ·
+              - img [ref=e380]
+              - text: 80 чел.
+            - generic [ref=e385]:
+              - generic [ref=e386]:
+                - generic [ref=e387]: 700 000
+                - generic [ref=e388]: сум / час
+              - img [ref=e389]
+        - link "Lecture Room (EM120) 1 Lecture Room (EM120) 2 Lecture Room (EM120) 3 Lecture Room (EM120) 4 Предыдущее фото Следующее фото Добавить в избранное Lecture Room (EM120) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3 150 м² · 120 чел. 700 000 сум / час" [ref=e391] [cursor=pointer]:
+          - /url: /ru/joylar/lecture-room-em120-30
+          - generic [ref=e392]:
+            - generic [ref=e393]:
+              - img "Lecture Room (EM120) 1" [ref=e395]
+              - img "Lecture Room (EM120) 2" [ref=e397]
+              - img "Lecture Room (EM120) 3" [ref=e399]
+              - img "Lecture Room (EM120) 4" [ref=e401]
+            - button "Предыдущее фото" [ref=e402]:
+              - img [ref=e403]
+            - button "Следующее фото" [ref=e405]:
+              - img [ref=e406]
+            - button "Добавить в избранное" [ref=e413]:
+              - img [ref=e414]
+          - generic [ref=e416]:
+            - heading "Lecture Room (EM120)" [level=3] [ref=e417]
+            - generic [ref=e418]:
+              - img [ref=e419]
+              - generic [ref=e422]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3
+            - generic [ref=e423]:
+              - img [ref=e424]
+              - text: 150 м²
+              - generic [ref=e429]: ·
+              - img [ref=e430]
+              - text: 120 чел.
+            - generic [ref=e435]:
+              - generic [ref=e436]:
+                - generic [ref=e437]: 700 000
+                - generic [ref=e438]: сум / час
+              - img [ref=e439]
+        - link "Teaching Room (EM100) 1 Teaching Room (EM100) 2 Teaching Room (EM100) 3 Teaching Room (EM100) 4 Teaching Room (EM100) 5 Предыдущее фото Следующее фото Добавить в избранное Teaching Room (EM100) Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24 145 м² · 100 чел. 700 000 сум / час" [ref=e441] [cursor=pointer]:
+          - /url: /ru/joylar/teaching-room-em100-31
+          - generic [ref=e442]:
+            - generic [ref=e443]:
+              - img "Teaching Room (EM100) 1" [ref=e445]
+              - img "Teaching Room (EM100) 2" [ref=e447]
+              - img "Teaching Room (EM100) 3" [ref=e449]
+              - img "Teaching Room (EM100) 4" [ref=e451]
+              - img "Teaching Room (EM100) 5" [ref=e453]
+            - button "Предыдущее фото" [ref=e454]:
+              - img [ref=e455]
+            - button "Следующее фото" [ref=e457]:
+              - img [ref=e458]
+            - button "Добавить в избранное" [ref=e466]:
+              - img [ref=e467]
+          - generic [ref=e469]:
+            - heading "Teaching Room (EM100)" [level=3] [ref=e470]
+            - generic [ref=e471]:
+              - img [ref=e472]
+              - generic [ref=e475]: Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24
+            - generic [ref=e476]:
+              - img [ref=e477]
+              - text: 145 м²
+              - generic [ref=e482]: ·
+              - img [ref=e483]
+              - text: 100 чел.
+            - generic [ref=e488]:
+              - generic [ref=e489]:
+                - generic [ref=e490]: 700 000
+                - generic [ref=e491]: сум / час
+              - img [ref=e492]
+        - link "Classroom (EM30) 1 Classroom (EM30) 2 Classroom (EM30) 3 Classroom (EM30) 4 Classroom (EM30) 5 Classroom (EM30) 6 Предыдущее фото Следующее фото Добавить в избранное Classroom (EM30) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор, дом 3 55 м² · 30 чел. 300 000 сум / час" [ref=e494] [cursor=pointer]:
+          - /url: /ru/joylar/classroom-em30
+          - generic [ref=e495]:
+            - generic [ref=e496]:
+              - img "Classroom (EM30) 1" [ref=e498]
+              - img "Classroom (EM30) 2" [ref=e500]
+              - img "Classroom (EM30) 3" [ref=e502]
+              - img "Classroom (EM30) 4" [ref=e504]
+              - img "Classroom (EM30) 5" [ref=e506]
+              - img "Classroom (EM30) 6" [ref=e508]
+            - button "Предыдущее фото" [ref=e509]:
+              - img [ref=e510]
+            - button "Следующее фото" [ref=e512]:
+              - img [ref=e513]
+            - button "Добавить в избранное" [ref=e521]:
+              - img [ref=e522]
+          - generic [ref=e524]:
+            - heading "Classroom (EM30)" [level=3] [ref=e525]
+            - generic [ref=e526]:
+              - img [ref=e527]
+              - generic [ref=e530]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор, дом 3
+            - generic [ref=e531]:
+              - img [ref=e532]
+              - text: 55 м²
+              - generic [ref=e537]: ·
+              - img [ref=e538]
+              - text: 30 чел.
+            - generic [ref=e543]:
+              - generic [ref=e544]:
+                - generic [ref=e545]: 300 000
+                - generic [ref=e546]: сум / час
+              - img [ref=e547]
+        - link "Training Room (EM48) 1 Training Room (EM48) 2 Training Room (EM48) 3 Training Room (EM48) 4 Training Room (EM48) 5 Предыдущее фото Следующее фото Добавить в избранное Training Room (EM48) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 100 м² · 48 чел. 500 000 сум / час" [ref=e549] [cursor=pointer]:
+          - /url: /ru/joylar/training-room-em48-33
+          - generic [ref=e550]:
+            - generic [ref=e551]:
+              - img "Training Room (EM48) 1" [ref=e553]
+              - img "Training Room (EM48) 2" [ref=e555]
+              - img "Training Room (EM48) 3" [ref=e557]
+              - img "Training Room (EM48) 4" [ref=e559]
+              - img "Training Room (EM48) 5" [ref=e561]
+            - button "Предыдущее фото" [ref=e562]:
+              - img [ref=e563]
+            - button "Следующее фото" [ref=e565]:
+              - img [ref=e566]
+            - button "Добавить в избранное" [ref=e574]:
+              - img [ref=e575]
+          - generic [ref=e577]:
+            - heading "Training Room (EM48)" [level=3] [ref=e578]
+            - generic [ref=e579]:
+              - img [ref=e580]
+              - generic [ref=e583]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e584]:
+              - img [ref=e585]
+              - text: 100 м²
+              - generic [ref=e590]: ·
+              - img [ref=e591]
+              - text: 48 чел.
+            - generic [ref=e596]:
+              - generic [ref=e597]:
+                - generic [ref=e598]: 500 000
+                - generic [ref=e599]: сум / час
+              - img [ref=e600]
+      - navigation "Пагинация" [ref=e603]:
+        - generic [ref=e604]:
+          - button "Назад страница" [disabled] [ref=e605]:
+            - img [ref=e606]
+            - generic [ref=e608]: Назад
+          - button "Страница 1" [ref=e609] [cursor=pointer]: "1"
+          - button "Страница 2" [ref=e610] [cursor=pointer]: "2"
+          - button "Страница 3" [ref=e611] [cursor=pointer]: "3"
+          - button "Страница 4" [ref=e612] [cursor=pointer]: "4"
+          - button "Вперёд страница" [ref=e613] [cursor=pointer]:
+            - generic [ref=e614]: Вперёд
+            - img [ref=e615]
+  - contentinfo [ref=e617]:
+    - generic:
+      - img
+    - generic [ref=e618]:
+      - generic [ref=e619]:
+        - link "getspace" [ref=e620] [cursor=pointer]:
+          - /url: /ru
+        - paragraph [ref=e621]: Платформа для поиска и аренды площадок в Ташкенте. Более 200 проверенных локаций.
+        - generic [ref=e622]:
+          - link "hello@getspace.uz" [ref=e623] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e625] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e626]:
+        - generic [ref=e627]:
+          - heading "Площадки" [level=4] [ref=e628]
+          - generic [ref=e629]:
+            - link "Банкетные залы" [ref=e630] [cursor=pointer]:
+              - /url: "#"
+            - link "Лофты" [ref=e631] [cursor=pointer]:
+              - /url: "#"
+            - link "Террасы" [ref=e632] [cursor=pointer]:
+              - /url: "#"
+            - link "Конференц-залы" [ref=e633] [cursor=pointer]:
+              - /url: "#"
+            - link "Фотостудии" [ref=e634] [cursor=pointer]:
+              - /url: "#"
+            - link "Сады" [ref=e635] [cursor=pointer]:
+              - /url: "#"
+            - link "Рестораны" [ref=e636] [cursor=pointer]:
+              - /url: "#"
+            - link "Коворкинги" [ref=e637] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e638]:
+          - heading "Компания" [level=4] [ref=e639]
+          - list [ref=e640]:
+            - listitem [ref=e641]:
+              - link "О нас" [ref=e642] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e643]:
+              - link "Блог" [ref=e644] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e645]:
+              - link "Партнёрам" [ref=e646] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e647]:
+              - link "Реклама" [ref=e648] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e649]:
+          - heading "Поддержка" [level=4] [ref=e650]
+          - list [ref=e651]:
+            - listitem [ref=e652]:
+              - link "Помощь" [ref=e653] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e654]:
+              - link "Контакты" [ref=e655] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e656]:
+              - link "Условия" [ref=e657] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e658]:
+              - link "Конфиденциальность" [ref=e659] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e661]:
+      - generic [ref=e662]:
+        - generic [ref=e663]: © 2026 getspace.uz
+        - generic [ref=e665]: Ташкент, Узбекистан
+      - generic [ref=e666]:
+        - link "Telegram" [ref=e667] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e668]
+        - link "Instagram" [ref=e670] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e671]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+        - generic:
+          - generic: getspace
+          - generic: AI помощник · онлайн
+        - button "Закрыть чат":
+          - img
+      - generic:
+        - generic:
+          - generic: Чат загружается...
+      - generic:
+        - textbox "Напишите сообщение…"
+        - button "Отправить" [disabled]:
+          - img
+  - button "Открыть чат" [ref=e674] [cursor=pointer]:
+    - img [ref=e675]
+  - alert [ref=e677]

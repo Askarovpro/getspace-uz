@@ -1,0 +1,419 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Tashkilotchilar" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Xizmatlar" [ref=e8] [cursor=pointer]:
+          - /url: /uz/services
+        - link "Blog" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Tilni almashtirish" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: uz
+        - link "Sevimlilar" [ref=e16] [cursor=pointer]:
+          - /url: /uz#favorites
+          - img [ref=e17]
+        - link "+998 77 060 90 90" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998770609090
+          - img [ref=e20]
+          - generic [ref=e22]: +998 77 060 90 90
+  - generic [ref=e24]:
+    - heading "Toshkentdagi tadbir joylari" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - text: "67"
+        - generic [ref=e28]: ta joy
+      - button "Toshkent" [ref=e30] [cursor=pointer]:
+        - generic [ref=e31]: Toshkent
+        - img [ref=e32]
+      - button "Filtrlar" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+        - text: Filtrlar
+      - generic [ref=e36]:
+        - button "Ro‘yxat" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - text: Ro‘yxat
+        - button "Aralash" [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+          - text: Aralash
+        - button "Xarita" [ref=e46] [cursor=pointer]:
+          - img [ref=e47]
+          - text: Xarita
+      - button "Auditoriya" [ref=e49] [cursor=pointer]
+      - button "Konferensiya zali" [ref=e50] [cursor=pointer]
+      - button "Muzokara xonasi" [ref=e51] [cursor=pointer]
+      - button "Sinfxona" [ref=e52] [cursor=pointer]
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - link "Conference hall (CB12) 1 Sevimlilarga qo'shish Conference hall (CB12) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 25 m² · 12 kishi 625 000 so'm / soat" [ref=e57] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb12
+          - generic [ref=e58]:
+            - img "Conference hall (CB12) 1" [ref=e61]
+            - button "Sevimlilarga qo'shish" [ref=e62]:
+              - img [ref=e63]
+          - generic [ref=e65]:
+            - heading "Conference hall (CB12)" [level=3] [ref=e66]
+            - generic [ref=e67]:
+              - img [ref=e68]
+              - generic [ref=e71]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e72]:
+              - img [ref=e73]
+              - text: 25 m²
+              - generic [ref=e78]: ·
+              - img [ref=e79]
+              - text: 12 kishi
+            - generic [ref=e84]:
+              - generic [ref=e85]:
+                - generic [ref=e86]: 625 000
+                - generic [ref=e87]: so'm / soat
+              - img [ref=e88]
+        - link "Conference hall (CT36) 1 Conference hall (CT36) 2 Conference hall (CT36) 3 Conference hall (CT36) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CT36) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 50 m² · 36 kishi 1 500 000 so'm / soat" [ref=e91] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-ct36
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - img "Conference hall (CT36) 1" [ref=e95]
+              - img "Conference hall (CT36) 2" [ref=e97]
+              - img "Conference hall (CT36) 3" [ref=e99]
+              - img "Conference hall (CT36) 4" [ref=e101]
+            - button "Oldingi rasm" [ref=e102]:
+              - img [ref=e103]
+            - button "Keyingi rasm" [ref=e105]:
+              - img [ref=e106]
+            - button "Sevimlilarga qo'shish" [ref=e113]:
+              - img [ref=e114]
+          - generic [ref=e116]:
+            - heading "Conference hall (CT36)" [level=3] [ref=e117]
+            - generic [ref=e118]:
+              - img [ref=e119]
+              - generic [ref=e122]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e123]:
+              - img [ref=e124]
+              - text: 50 m²
+              - generic [ref=e129]: ·
+              - img [ref=e130]
+              - text: 36 kishi
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]: 1 500 000
+                - generic [ref=e138]: so'm / soat
+              - img [ref=e139]
+        - link "Conference hall (CB42) 1 Conference hall (CB42) 2 Conference hall (CB42) 3 Conference hall (CB42) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CB42) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 55 m² · 42 kishi 1 500 000 so'm / soat" [ref=e142] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb42
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - img "Conference hall (CB42) 1" [ref=e146]
+              - img "Conference hall (CB42) 2" [ref=e148]
+              - img "Conference hall (CB42) 3" [ref=e150]
+              - img "Conference hall (CB42) 4" [ref=e152]
+            - button "Oldingi rasm" [ref=e153]:
+              - img [ref=e154]
+            - button "Keyingi rasm" [ref=e156]:
+              - img [ref=e157]
+            - button "Sevimlilarga qo'shish" [ref=e164]:
+              - img [ref=e165]
+          - generic [ref=e167]:
+            - heading "Conference hall (CB42)" [level=3] [ref=e168]
+            - generic [ref=e169]:
+              - img [ref=e170]
+              - generic [ref=e173]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e174]:
+              - img [ref=e175]
+              - text: 55 m²
+              - generic [ref=e180]: ·
+              - img [ref=e181]
+              - text: 42 kishi
+            - generic [ref=e186]:
+              - generic [ref=e187]:
+                - generic [ref=e188]: 1 500 000
+                - generic [ref=e189]: so'm / soat
+              - img [ref=e190]
+        - link "Conference hall (CGB210) 1 Conference hall (CGB210) 2 Conference hall (CGB210) 3 Conference hall (CGB210) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CGB210) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 240 m² · 210 kishi 3 250 000 so'm / soat" [ref=e193] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cgb210
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - img "Conference hall (CGB210) 1" [ref=e197]
+              - img "Conference hall (CGB210) 2" [ref=e199]
+              - img "Conference hall (CGB210) 3" [ref=e201]
+              - img "Conference hall (CGB210) 4" [ref=e203]
+            - button "Oldingi rasm" [ref=e204]:
+              - img [ref=e205]
+            - button "Keyingi rasm" [ref=e207]:
+              - img [ref=e208]
+            - button "Sevimlilarga qo'shish" [ref=e215]:
+              - img [ref=e216]
+          - generic [ref=e218]:
+            - heading "Conference hall (CGB210)" [level=3] [ref=e219]
+            - generic [ref=e220]:
+              - img [ref=e221]
+              - generic [ref=e224]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e225]:
+              - img [ref=e226]
+              - text: 240 m²
+              - generic [ref=e231]: ·
+              - img [ref=e232]
+              - text: 210 kishi
+            - generic [ref=e237]:
+              - generic [ref=e238]:
+                - generic [ref=e239]: 3 250 000
+                - generic [ref=e240]: so'm / soat
+              - img [ref=e241]
+        - link "Conference hall (CB70) 1 Conference hall (CB70) 2 Conference hall (CB70) 3 Conference hall (CB70) 4 Conference hall (CB70) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CB70) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 95 m² · 70 kishi 2 000 000 so'm / soat" [ref=e244] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb70
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - img "Conference hall (CB70) 1" [ref=e248]
+              - img "Conference hall (CB70) 2" [ref=e250]
+              - img "Conference hall (CB70) 3" [ref=e252]
+              - img "Conference hall (CB70) 4" [ref=e254]
+              - img "Conference hall (CB70) 5" [ref=e256]
+            - button "Oldingi rasm" [ref=e257]:
+              - img [ref=e258]
+            - button "Keyingi rasm" [ref=e260]:
+              - img [ref=e261]
+            - button "Sevimlilarga qo'shish" [ref=e269]:
+              - img [ref=e270]
+          - generic [ref=e272]:
+            - heading "Conference hall (CB70)" [level=3] [ref=e273]
+            - generic [ref=e274]:
+              - img [ref=e275]
+              - generic [ref=e278]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e279]:
+              - img [ref=e280]
+              - text: 95 m²
+              - generic [ref=e285]: ·
+              - img [ref=e286]
+              - text: 70 kishi
+            - generic [ref=e291]:
+              - generic [ref=e292]:
+                - generic [ref=e293]: 2 000 000
+                - generic [ref=e294]: so'm / soat
+              - img [ref=e295]
+        - link "Conference hall (CS135) 1 Conference hall (CS135) 2 Conference hall (CS135) 3 Conference hall (CS135) 4 Conference hall (CS135) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CS135) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 145 m² · 135 kishi 2 325 000 so'm / soat" [ref=e298] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cs135
+          - generic [ref=e299]:
+            - generic [ref=e300]:
+              - img "Conference hall (CS135) 1" [ref=e302]
+              - img "Conference hall (CS135) 2" [ref=e304]
+              - img "Conference hall (CS135) 3" [ref=e306]
+              - img "Conference hall (CS135) 4" [ref=e308]
+              - img "Conference hall (CS135) 5" [ref=e310]
+            - button "Oldingi rasm" [ref=e311]:
+              - img [ref=e312]
+            - button "Keyingi rasm" [ref=e314]:
+              - img [ref=e315]
+            - button "Sevimlilarga qo'shish" [ref=e323]:
+              - img [ref=e324]
+          - generic [ref=e326]:
+            - heading "Conference hall (CS135)" [level=3] [ref=e327]
+            - generic [ref=e328]:
+              - img [ref=e329]
+              - generic [ref=e332]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e333]:
+              - img [ref=e334]
+              - text: 145 m²
+              - generic [ref=e339]: ·
+              - img [ref=e340]
+              - text: 135 kishi
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - generic [ref=e347]: 2 325 000
+                - generic [ref=e348]: so'm / soat
+              - img [ref=e349]
+        - link "Conference Hall Prime (OV50) 1 Conference Hall Prime (OV50) 2 Conference Hall Prime (OV50) 3 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall Prime (OV50) Toshkent sh., Mirzo Ulug'bek tumani, Milliy bog' ko‘chasi, 80/4 60 m² · 50 kishi 750 000 so'm / soat" [ref=e352] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-prime-ov50
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - img "Conference Hall Prime (OV50) 1" [ref=e356]
+              - img "Conference Hall Prime (OV50) 2" [ref=e358]
+              - img "Conference Hall Prime (OV50) 3" [ref=e360]
+            - button "Oldingi rasm" [ref=e361]:
+              - img [ref=e362]
+            - button "Keyingi rasm" [ref=e364]:
+              - img [ref=e365]
+            - button "Sevimlilarga qo'shish" [ref=e371]:
+              - img [ref=e372]
+          - generic [ref=e374]:
+            - heading "Conference Hall Prime (OV50)" [level=3] [ref=e375]
+            - generic [ref=e376]:
+              - img [ref=e377]
+              - generic [ref=e380]: Toshkent sh., Mirzo Ulug'bek tumani, Milliy bog' ko‘chasi, 80/4
+            - generic [ref=e381]:
+              - img [ref=e382]
+              - text: 60 m²
+              - generic [ref=e387]: ·
+              - img [ref=e388]
+              - text: 50 kishi
+            - generic [ref=e393]:
+              - generic [ref=e394]:
+                - generic [ref=e395]: 750 000
+                - generic [ref=e396]: so'm / soat
+              - img [ref=e397]
+        - link "Conference Hall (TTS22) Sevimlilarga qo'shish Conference Hall (TTS22) Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40 40 m² · 22 kishi 550 000 so'm / soat" [ref=e400] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-tts22
+          - generic [ref=e401]:
+            - img "Conference Hall (TTS22)" [ref=e403]
+            - button "Sevimlilarga qo'shish" [ref=e404]:
+              - img [ref=e405]
+          - generic [ref=e407]:
+            - heading "Conference Hall (TTS22)" [level=3] [ref=e408]
+            - generic [ref=e409]:
+              - img [ref=e410]
+              - generic [ref=e413]: Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40
+            - generic [ref=e414]:
+              - img [ref=e415]
+              - text: 40 m²
+              - generic [ref=e420]: ·
+              - img [ref=e421]
+              - text: 22 kishi
+            - generic [ref=e426]:
+              - generic [ref=e427]:
+                - generic [ref=e428]: 550 000
+                - generic [ref=e429]: so'm / soat
+              - img [ref=e430]
+        - link "Conference Hall (TTA80) 1 Conference Hall (TTA80) 2 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall (TTA80) Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40 80 m² · 80 kishi 825 000 so'm / soat" [ref=e433] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-tta80
+          - generic [ref=e434]:
+            - generic [ref=e435]:
+              - img "Conference Hall (TTA80) 1" [ref=e437]
+              - img "Conference Hall (TTA80) 2" [ref=e439]
+            - button "Oldingi rasm" [ref=e440]:
+              - img [ref=e441]
+            - button "Keyingi rasm" [ref=e443]:
+              - img [ref=e444]
+            - button "Sevimlilarga qo'shish" [ref=e449]:
+              - img [ref=e450]
+          - generic [ref=e452]:
+            - heading "Conference Hall (TTA80)" [level=3] [ref=e453]
+            - generic [ref=e454]:
+              - img [ref=e455]
+              - generic [ref=e458]: Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40
+            - generic [ref=e459]:
+              - img [ref=e460]
+              - text: 80 m²
+              - generic [ref=e465]: ·
+              - img [ref=e466]
+              - text: 80 kishi
+            - generic [ref=e471]:
+              - generic [ref=e472]:
+                - generic [ref=e473]: 825 000
+                - generic [ref=e474]: so'm / soat
+              - img [ref=e475]
+        - link "Conference Zone (KP50) 1 Sevimlilarga qo'shish Conference Zone (KP50) г. Ташкент, Юнусабадский район, ул. Майкурган, д. 62 А 60 m² · 50 kishi 625 000 so'm / soat" [ref=e478] [cursor=pointer]:
+          - /url: /uz/joylar/conference-zone-kp50
+          - generic [ref=e479]:
+            - img "Conference Zone (KP50) 1" [ref=e482]
+            - button "Sevimlilarga qo'shish" [ref=e483]:
+              - img [ref=e484]
+          - generic [ref=e486]:
+            - heading "Conference Zone (KP50)" [level=3] [ref=e487]
+            - generic [ref=e488]:
+              - img [ref=e489]
+              - generic [ref=e492]: г. Ташкент, Юнусабадский район, ул. Майкурган, д. 62 А
+            - generic [ref=e493]:
+              - img [ref=e494]
+              - text: 60 m²
+              - generic [ref=e499]: ·
+              - img [ref=e500]
+              - text: 50 kishi
+            - generic [ref=e505]:
+              - generic [ref=e506]:
+                - generic [ref=e507]: 625 000
+                - generic [ref=e508]: so'm / soat
+              - img [ref=e509]
+        - link "Waves Conference Hall (TE60) 1 Sevimlilarga qo'shish Waves Conference Hall (TE60) Toshkent sh., Yunusobod tumani, Xushnavo ko'chasi, 13 70 m² · 60 kishi 450 000 so'm / soat" [ref=e512] [cursor=pointer]:
+          - /url: /uz/joylar/waves-conference-hall-te60
+          - generic [ref=e513]:
+            - img "Waves Conference Hall (TE60) 1" [ref=e516]
+            - button "Sevimlilarga qo'shish" [ref=e517]:
+              - img [ref=e518]
+          - generic [ref=e520]:
+            - heading "Waves Conference Hall (TE60)" [level=3] [ref=e521]
+            - generic [ref=e522]:
+              - img [ref=e523]
+              - generic [ref=e526]: Toshkent sh., Yunusobod tumani, Xushnavo ko'chasi, 13
+            - generic [ref=e527]:
+              - img [ref=e528]
+              - text: 70 m²
+              - generic [ref=e533]: ·
+              - img [ref=e534]
+              - text: 60 kishi
+            - generic [ref=e539]:
+              - generic [ref=e540]:
+                - generic [ref=e541]: 450 000
+                - generic [ref=e542]: so'm / soat
+              - img [ref=e543]
+        - link "Conference Hall (PB67) 1 Conference Hall (PB67) 2 Conference Hall (PB67) 3 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall (PB67) Toshkent sh. Yashnobod tumani, Votkina ko'chasi, 119 90 m² · 67 kishi 375 000 so'm / soat" [ref=e546] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-pb67
+          - generic [ref=e547]:
+            - generic [ref=e548]:
+              - img "Conference Hall (PB67) 1" [ref=e550]
+              - img "Conference Hall (PB67) 2" [ref=e552]
+              - img "Conference Hall (PB67) 3" [ref=e554]
+            - button "Oldingi rasm" [ref=e555]:
+              - img [ref=e556]
+            - button "Keyingi rasm" [ref=e558]:
+              - img [ref=e559]
+            - button "Sevimlilarga qo'shish" [ref=e565]:
+              - img [ref=e566]
+          - generic [ref=e568]:
+            - heading "Conference Hall (PB67)" [level=3] [ref=e569]
+            - generic [ref=e570]:
+              - img [ref=e571]
+              - generic [ref=e574]: Toshkent sh. Yashnobod tumani, Votkina ko'chasi, 119
+            - generic [ref=e575]:
+              - img [ref=e576]
+              - text: 90 m²
+              - generic [ref=e581]: ·
+              - img [ref=e582]
+              - text: 67 kishi
+            - generic [ref=e587]:
+              - generic [ref=e588]:
+                - generic [ref=e589]: 375 000
+                - generic [ref=e590]: so'm / soat
+              - img [ref=e591]
+      - navigation "Sahifalash" [ref=e594]:
+        - generic [ref=e595]:
+          - button "Oldingi sahifa" [disabled] [ref=e596]:
+            - img [ref=e597]
+            - generic [ref=e599]: Oldingi
+          - button "Sahifa 1" [ref=e600] [cursor=pointer]: "1"
+          - button "Sahifa 2" [ref=e601] [cursor=pointer]: "2"
+          - button "Sahifa 3" [ref=e602] [cursor=pointer]: "3"
+          - button "Sahifa 4" [ref=e603] [cursor=pointer]: "4"
+          - button "Sahifa 5" [ref=e604] [cursor=pointer]: "5"
+          - button "Sahifa 6" [ref=e605] [cursor=pointer]: "6"
+          - button "Keyingi sahifa" [ref=e606] [cursor=pointer]:
+            - generic [ref=e607]: Keyingi
+            - img [ref=e608]
+    - generic [ref=e614]: Xarita yuklanmoqda…
+  - contentinfo [ref=e615]:
+    - generic [ref=e616]:
+      - generic [ref=e617]:
+        - generic [ref=e618]:
+          - link "getspace" [ref=e619] [cursor=pointer]:
+            - /url: /uz
+            - generic [ref=e620]: getspace
+          - paragraph [ref=e621]: Toshkentda tadbir joylarini topish va bron qilish platformasi.
+        - generic [ref=e622]:
+          - generic [ref=e623]:
+            - link "hello@getspace.uz" [ref=e624] [cursor=pointer]:
+              - /url: mailto:hello@getspace.uz
+            - link "+998 77 060 90 90" [ref=e625] [cursor=pointer]:
+              - /url: tel:+998770609090
+          - generic [ref=e626]:
+            - link "Telegram" [ref=e627] [cursor=pointer]:
+              - /url: https://t.me/getspace_uz
+              - img [ref=e628]
+            - link "Instagram" [ref=e630] [cursor=pointer]:
+              - /url: https://instagram.com/getspace.uz
+              - img [ref=e631]
+      - generic [ref=e634]:
+        - generic [ref=e635]: © 2026 getspace.uz
+        - generic [ref=e636]: Toshkent, O'zbekiston
+  - alert [ref=e637]

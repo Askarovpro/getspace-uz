@@ -1,0 +1,146 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Tashkilotchilar" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Xizmatlar" [ref=e8] [cursor=pointer]:
+          - /url: /uz/services
+        - link "Blog" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Tilni almashtirish" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: uz
+        - button "Sevimlilar" [ref=e16] [cursor=pointer]:
+          - img [ref=e17]
+        - link "+998 99 446 80 80" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e20]
+          - generic [ref=e22]: +998 99 446 80 80
+  - generic [ref=e24]:
+    - heading "Toshkentdagi tadbir joylari" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - button "Filtrlar" [ref=e27] [cursor=pointer]:
+        - img [ref=e28]
+        - text: Filtrlar
+      - generic [ref=e29]:
+        - button "Tavsiya etilgan" [ref=e30] [cursor=pointer]
+        - button "Avval arzon" [ref=e31] [cursor=pointer]
+        - button "Avval qimmat" [ref=e32] [cursor=pointer]
+        - button "Reyting bo‘yicha" [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - button "Xarita" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Xarita
+        - button "Ro‘yxat" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Ro‘yxat
+  - main [ref=e45]:
+    - generic [ref=e46]:
+      - img [ref=e48]
+      - heading "Hech narsa topilmadi" [level=3] [ref=e53]
+      - paragraph [ref=e54]: Qidiruv parametrlarini o‘zgartirib ko‘ring
+  - contentinfo [ref=e55]:
+    - generic:
+      - img
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - link "getspace" [ref=e58] [cursor=pointer]:
+          - /url: /uz
+        - paragraph [ref=e59]: Toshkentda tadbir joylarini topish va bron qilish platformasi. 200 dan ortiq tekshirilgan joylar.
+        - generic [ref=e60]:
+          - link "hello@getspace.uz" [ref=e61] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e63] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - heading "Joylar" [level=4] [ref=e66]
+          - generic [ref=e67]:
+            - link "Banket zallari" [ref=e68] [cursor=pointer]:
+              - /url: "#"
+            - link "Loftlar" [ref=e69] [cursor=pointer]:
+              - /url: "#"
+            - link "Terrasalar" [ref=e70] [cursor=pointer]:
+              - /url: "#"
+            - link "Konferensiya zallari" [ref=e71] [cursor=pointer]:
+              - /url: "#"
+            - link "Fotostudiyalar" [ref=e72] [cursor=pointer]:
+              - /url: "#"
+            - link "Bog'lar" [ref=e73] [cursor=pointer]:
+              - /url: "#"
+            - link "Restoranlar" [ref=e74] [cursor=pointer]:
+              - /url: "#"
+            - link "Kovorkinglar" [ref=e75] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e76]:
+          - heading "Kompaniya" [level=4] [ref=e77]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - link "Biz haqimizda" [ref=e80] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e81]:
+              - link "Blog" [ref=e82] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e83]:
+              - link "Hamkorlarga" [ref=e84] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e85]:
+              - link "Reklama" [ref=e86] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e87]:
+          - heading "Qo'llab-quvvatlash" [level=4] [ref=e88]
+          - list [ref=e89]:
+            - listitem [ref=e90]:
+              - link "Yordam" [ref=e91] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e92]:
+              - link "Kontaktlar" [ref=e93] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e94]:
+              - link "Shartlar" [ref=e95] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e96]:
+              - link "Maxfiylik" [ref=e97] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]: © 2026 getspace.uz
+        - generic [ref=e103]: Toshkent, O'zbekiston
+      - generic [ref=e104]:
+        - link "Telegram" [ref=e105] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e106]
+        - link "Instagram" [ref=e108] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e109]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+        - generic:
+          - generic: getspace
+          - generic: AI yordamchi · onlayn
+        - button "Chatni yopish":
+          - img
+      - generic:
+        - generic:
+          - generic:
+            - generic: Yordamchi
+            - generic:
+              - text: Salom! Men getspace yordamchisiman. Joy tanlash, narx, sig’im yoki tuman bo’yicha yozing — tezda yo’naltirib beraman.
+              - generic: 10:39
+      - generic:
+        - textbox "Xabar yozing…"
+        - button "Yuborish" [disabled]:
+          - img
+  - button "Chatni ochish" [ref=e112] [cursor=pointer]:
+    - img [ref=e113]
+  - alert [ref=e115]

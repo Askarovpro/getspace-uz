@@ -1,0 +1,288 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum InquiryType {
+  CALLBACK
+  BOOKING
+}
+
+enum InquiryStatus {
+  NEW
+  IN_PROGRESS
+  DONE
+}
+
+enum ChatConversationStatus {
+  OPEN
+  NEEDS_HUMAN
+  RESOLVED
+}
+
+enum ChatMessageRole {
+  USER
+  ASSISTANT
+  HUMAN
+}
+
+enum VenueReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum AdminRole {
+  OWNER
+  SALES
+  CONTENT
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         AdminRole @default(OWNER)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model AdBanner {
+  id              String   @id @default(cuid())
+  placement       String
+  brandLabel      String
+  title           String
+  titleI18n       Json?
+  description     String
+  descriptionI18n Json?
+  ctaLabel        String
+  ctaLabelI18n    Json?
+  targetUrl       String
+  imageUrl        String
+  active          Boolean  @default(true)
+  sortOrder       Int      @default(0)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([placement, active, sortOrder])
+}
+
+model VenueCategory {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  name      String   @unique
+  nameI18n  Json?
+  sortOrder Int      @default(0)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  venues Venue[]
+}
+
+model Venue {
+  id              Int      @id @default(autoincrement())
+  slug            String   @unique
+  name            String
+  nameI18n        Json?
+  studio          String
+  studioI18n      Json?
+  address         String
+  addressI18n     Json?
+  area            Int
+  height          Float
+  price           Int
+  rating          Float    @default(0)
+  reviews         Int      @default(0)
+  tags            String[] @default([])
+  events          String[] @default([])
+  styles          String[] @default([])
+  online          Boolean  @default(false)
+  promoted        Boolean  @default(false)
+  lat             Float?
+  lng             Float?
+  metro           Int?
+  gradient        String?
+  categoryId      String
+  capacity        Int
+  description     String
+  descriptionI18n Json?
+  images          Int      @default(0)
+  imageUrl        String?
+  active          Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  category      VenueCategory  @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  gallery       VenueImage[]
+  amenities     VenueAmenity[]
+  reviewEntries VenueReview[]
+  inquiries     Inquiry[]
+  salesInfo     VenueSalesInfo?
+
+  @@index([active])
+  @@index([categoryId])
+}
+
+model VenueSalesInfo {
+  id                String    @id @default(cuid())
+  venueId           Int       @unique
+  partnerName       String?
+  managerName       String?
+  managerPhone      String?
+  managerTelegram   String?
+  partnerPrice      Int?
+  priceHalfDay      Int?
+  priceDay          Int?
+  minBooking        String?
+  commissionPercent Float?
+  commissionType    String?
+  paymentTerms      String?
+  contractStatus    String?
+  includedServices  String?
+  extraServices     String?
+  decisionMakerRole String?
+  salesNotes        String?
+  lastContactAt     DateTime?
+  nextFollowUpAt    DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  venue Venue @relation(fields: [venueId], references: [id], onDelete: Cascade)
+
+  @@index([nextFollowUpAt])
+}
+
+model VenueImage {
+  id        String   @id @default(cuid())
+  venueId   Int
+  url       String
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  venue Venue @relation(fields: [venueId], references: [id], onDelete: Cascade)
+
+  @@index([venueId, sortOrder])
+}
+
+model Amenity {
+  id        String         @id @default(cuid())
+  name      String         @unique
+  nameI18n  Json?
+  iconKey   String?
+  venues    VenueAmenity[]
+  createdAt DateTime       @default(now())
+}
+
+model EventOption {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  nameI18n  Json?
+  active    Boolean  @default(true)
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([active, sortOrder, name])
+}
+
+model VenueAmenity {
+  venueId   Int
+  amenityId String
+  sortOrder Int    @default(0)
+
+  venue   Venue   @relation(fields: [venueId], references: [id], onDelete: Cascade)
+  amenity Amenity @relation(fields: [amenityId], references: [id], onDelete: Cascade)
+
+  @@id([venueId, amenityId])
+  @@index([venueId, sortOrder])
+}
+
+model VenueReview {
+  id         String            @id @default(cuid())
+  venueId    Int
+  name       String
+  phone      String?
+  rating     Int
+  text       String
+  dateLabel  String
+  status     VenueReviewStatus @default(APPROVED)
+  sourcePath String?
+  sortOrder  Int               @default(0)
+  createdAt  DateTime          @default(now())
+
+  venue Venue @relation(fields: [venueId], references: [id], onDelete: Cascade)
+
+  @@index([venueId, sortOrder])
+  @@index([status, createdAt])
+}
+
+model Inquiry {
+  id                Int           @id @default(autoincrement())
+  type              InquiryType
+  status            InquiryStatus @default(NEW)
+  venueId           Int?
+  venueNameSnapshot String?
+  name              String?
+  phone             String
+  guests            String?
+  eventDate         DateTime?
+  sourcePath        String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  venue Venue? @relation(fields: [venueId], references: [id], onDelete: SetNull)
+
+  @@index([status])
+  @@index([venueId])
+}
+
+model ChatConversation {
+  id                 String                 @id @default(cuid())
+  visitorId          String                 @unique
+  locale             String
+  sourcePath         String?
+  status             ChatConversationStatus @default(OPEN)
+  handoffReason      String?
+  leadName           String?
+  leadPhone          String?
+  leadCapturedAt     DateTime?
+  leadInquiryId      Int?
+  lastMessagePreview String?
+  lastResponseId     String?
+  createdAt          DateTime               @default(now())
+  updatedAt          DateTime               @updatedAt
+
+  messages ChatMessage[]
+
+  @@index([status, updatedAt])
+  @@index([updatedAt])
+}
+
+model ChatMessage {
+  id                  Int             @id @default(autoincrement())
+  conversationId      String
+  role                ChatMessageRole @default(USER)
+  visitorId           String
+  locale              String
+  sourcePath          String?
+  text                String
+  aiModel             String?
+  handoffReason       String?
+  telegramMessageId   String?
+  telegramDeliveredAt DateTime?
+  telegramError       String?
+  createdAt           DateTime        @default(now())
+  updatedAt           DateTime        @updatedAt
+
+  conversation ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@index([createdAt])
+  @@index([visitorId])
+}

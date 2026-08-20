@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-jakarta bg-surface text-txt-primary antialiased;
+  }
+
+  /* Prevent widows on headings (Web Interface Guidelines) */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  /* Long-form text: prevent orphans */
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Focus-visible: accessible keyboard focus ring */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-navy/40 rounded-sm;
+  }
+
+  /* Rounded interactive elements get rounded focus ring */
+  [class*="rounded-full"]:focus-visible {
+    @apply outline-2 outline-offset-2 outline-navy/40;
+    border-radius: inherit;
+  }
+
+  /* Touch optimization (Web Interface Guidelines) */
+  a, button, [role="button"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Prevent iOS zoom on input focus */
+  @supports (-webkit-touch-callout: none) {
+    input[type="tel"],
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="search"],
+    input[type="password"],
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+}
+
+@layer utilities {
+  /* Tabular numbers for prices, ratings, stats (Web Interface Guidelines) */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Respect prefers-reduced-motion (Web Interface Guidelines) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(5px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.25); }
+  50% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+.animate-pop-in {
+  animation: popIn 0.2s ease forwards;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+
+/* Keep mobile map mode focused: footer and chat widgets stay out of the map. */
+@media (max-width: 1023px) {
+  body[data-map-active] footer,
+  body[data-map-active] jdiv,
+  body[data-map-active] #jivo-iframe-container,
+  body[data-map-active] iframe[src*="jivosite"],
+  body[data-map-active] iframe[id*="jivo"],
+  body[data-map-active] div[id*="jivo"],
+  body[data-map-active] div[class*="jivo"],
+  body[data-map-active] .fixed.z-\[100\],
+  body[data-map-active] .fixed.z-\[99\] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+}

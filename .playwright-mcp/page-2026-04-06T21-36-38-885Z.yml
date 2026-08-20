@@ -1,0 +1,302 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - generic [ref=e6]:
+        - button "Tilni almashtirish" [ref=e7] [cursor=pointer]:
+          - img [ref=e8]
+          - generic [ref=e11]: uz
+        - link [ref=e12] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e13]
+        - button "Menyu" [ref=e15] [cursor=pointer]:
+          - img [ref=e16]
+  - generic [ref=e17]:
+    - navigation [ref=e19]:
+      - link "Joylar" [ref=e20] [cursor=pointer]:
+        - /url: /uz
+      - img [ref=e21]
+      - generic [ref=e23]: Event Zone Premium (EM200)
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - img "Event Zone Premium (EM200) 1" [ref=e29] [cursor=pointer]
+        - img "Event Zone Premium (EM200) 2" [ref=e31] [cursor=pointer]
+        - img "Event Zone Premium (EM200) 3" [ref=e33] [cursor=pointer]
+        - img "Event Zone Premium (EM200) 4" [ref=e35] [cursor=pointer]
+        - img "Event Zone Premium (EM200) 5" [ref=e37] [cursor=pointer]
+      - generic [ref=e38]:
+        - img [ref=e39]
+        - generic [ref=e43]: 1 / 5
+      - button "Barcha rasmlar" [ref=e44] [cursor=pointer]:
+        - img [ref=e45]
+        - generic [ref=e49]: Barcha rasmlar
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - heading "Event Zone Premium (EM200)" [level=1] [ref=e61]
+          - generic [ref=e62]:
+            - button "Sevimlilar" [ref=e63] [cursor=pointer]:
+              - img [ref=e64]
+            - button "Ulashish" [ref=e66] [cursor=pointer]:
+              - img [ref=e67]
+        - generic [ref=e73]:
+          - img [ref=e74]
+          - generic [ref=e77]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+      - generic [ref=e79]:
+        - heading "Xususiyatlar" [level=2] [ref=e80]
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - img [ref=e84]
+            - generic [ref=e89]: 177 m²
+            - generic [ref=e90]: Maydon
+          - generic [ref=e91]:
+            - img [ref=e93]
+            - generic [ref=e98]: "200"
+            - generic [ref=e99]: Sig‘im
+          - generic [ref=e100]:
+            - img [ref=e102]
+            - generic [ref=e105]: 3 m
+            - generic [ref=e106]: Balandlik
+      - generic [ref=e108]:
+        - heading "Joy haqida" [level=2] [ref=e109]
+        - paragraph [ref=e110]: "✨ Event Zone Premium (EM200) — зал, где сочетаются эстетика, комфорт и современные технологии! 📍 Расположение: престижный «Мечетный ряд», в самом центре города. Преимущества: ✅ Площадь — 177 м², вме…"
+        - button "Davomini o‘qish" [ref=e111] [cursor=pointer]:
+          - text: Davomini o‘qish
+          - img [ref=e112]
+      - generic [ref=e115]:
+        - heading "Qulayliklar va jihozlar" [level=2] [ref=e116]
+        - generic [ref=e118]:
+          - img [ref=e120]
+          - generic [ref=e122]: remove
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - heading "Sharhlar" [level=2] [ref=e126]
+          - generic [ref=e127]:
+            - generic "Reyting 0 / 5" [ref=e128]:
+              - img [ref=e129]
+              - img [ref=e131]
+              - img [ref=e133]
+              - img [ref=e135]
+              - img [ref=e137]
+            - generic [ref=e139]: "0"
+            - generic [ref=e140]: / 5
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]: "5"
+              - img [ref=e145]
+            - generic [ref=e148]: "0"
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - generic [ref=e151]: "4"
+              - img [ref=e152]
+            - generic [ref=e155]: "0"
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: "3"
+              - img [ref=e159]
+            - generic [ref=e162]: "0"
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - generic [ref=e165]: "2"
+              - img [ref=e166]
+            - generic [ref=e169]: "0"
+          - generic [ref=e170]:
+            - generic [ref=e171]:
+              - generic [ref=e172]: "1"
+              - img [ref=e173]
+            - generic [ref=e176]: "0"
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - generic [ref=e180]: Sharh qoldirish
+            - generic [ref=e181]: Ism, telefon va taassurotingizni yozing. Admin tasdiqlagach saytda chiqadi.
+          - button "Sharh qoldirish" [ref=e182] [cursor=pointer]
+      - generic [ref=e184]:
+        - heading "Joylashuv" [level=2] [ref=e185]
+        - generic [ref=e188]:
+          - region "Map" [ref=e189]
+          - iframe [ref=e194]:
+            
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - heading "O‘xshash joylar" [level=2] [ref=e198]
+          - link "Barcha joylar →" [ref=e200] [cursor=pointer]:
+            - /url: /uz
+        - generic [ref=e201]:
+          - link "Seminar Room (EM25) 1 Seminar Room (EM25) 2 Seminar Room (EM25) 3 Seminar Room (EM25) 4 Sevimlilarga qo'shish Seminar Room (EM25) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 55 m² · 25 kishi 300 000 so'm / soat" [ref=e203] [cursor=pointer]:
+            - /url: /uz/joylar/seminar-room-em25-25
+            - generic [ref=e204]:
+              - generic [ref=e205]:
+                - img "Seminar Room (EM25) 1" [ref=e207]
+                - img "Seminar Room (EM25) 2" [ref=e209]
+                - img "Seminar Room (EM25) 3" [ref=e211]
+                - img "Seminar Room (EM25) 4" [ref=e213]
+              - button "Sevimlilarga qo'shish" [ref=e219]:
+                - img [ref=e220]
+            - generic [ref=e222]:
+              - heading "Seminar Room (EM25)" [level=3] [ref=e223]
+              - generic [ref=e224]:
+                - img [ref=e225]
+                - generic [ref=e228]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+              - generic [ref=e229]:
+                - img [ref=e230]
+                - text: 55 m²
+                - generic [ref=e235]: ·
+                - img [ref=e236]
+                - text: 25 kishi
+              - generic [ref=e241]:
+                - generic [ref=e242]:
+                  - generic [ref=e243]: 300 000
+                  - generic [ref=e244]: so'm / soat
+                - img [ref=e245]
+          - link "Event Zone (EM250) 1 Event Zone (EM250) 2 Event Zone (EM250) 3 Event Zone (EM250) 4 Event Zone (EM250) 5 Event Zone (EM250) 6 Sevimlilarga qo'shish Event Zone (EM250) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 210 m² · 250 kishi 1 300 000 so'm / soat" [ref=e248] [cursor=pointer]:
+            - /url: /uz/joylar/event-zone-em250-26
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - img "Event Zone (EM250) 1" [ref=e252]
+                - img "Event Zone (EM250) 2" [ref=e254]
+                - img "Event Zone (EM250) 3" [ref=e256]
+                - img "Event Zone (EM250) 4" [ref=e258]
+                - img "Event Zone (EM250) 5" [ref=e260]
+                - img "Event Zone (EM250) 6" [ref=e262]
+              - button "Sevimlilarga qo'shish" [ref=e269]:
+                - img [ref=e270]
+            - generic [ref=e272]:
+              - heading "Event Zone (EM250)" [level=3] [ref=e273]
+              - generic [ref=e274]:
+                - img [ref=e275]
+                - generic [ref=e278]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+              - generic [ref=e279]:
+                - img [ref=e280]
+                - text: 210 m²
+                - generic [ref=e285]: ·
+                - img [ref=e286]
+                - text: 250 kishi
+              - generic [ref=e291]:
+                - generic [ref=e292]:
+                  - generic [ref=e293]: 1 300 000
+                  - generic [ref=e294]: so'm / soat
+                - img [ref=e295]
+          - link "Event Zone VIP (EM200) 1 Event Zone VIP (EM200) 2 Event Zone VIP (EM200) 3 Event Zone VIP (EM200) 4 Event Zone VIP (EM200) 5 Sevimlilarga qo'shish Event Zone VIP (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 185 m² · 200 kishi 1 200 000 so'm / soat" [ref=e298] [cursor=pointer]:
+            - /url: /uz/joylar/event-zone-vip-em200-27
+            - generic [ref=e299]:
+              - generic [ref=e300]:
+                - img "Event Zone VIP (EM200) 1" [ref=e302]
+                - img "Event Zone VIP (EM200) 2" [ref=e304]
+                - img "Event Zone VIP (EM200) 3" [ref=e306]
+                - img "Event Zone VIP (EM200) 4" [ref=e308]
+                - img "Event Zone VIP (EM200) 5" [ref=e310]
+              - button "Sevimlilarga qo'shish" [ref=e317]:
+                - img [ref=e318]
+            - generic [ref=e320]:
+              - heading "Event Zone VIP (EM200)" [level=3] [ref=e321]
+              - generic [ref=e322]:
+                - img [ref=e323]
+                - generic [ref=e326]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+              - generic [ref=e327]:
+                - img [ref=e328]
+                - text: 185 m²
+                - generic [ref=e333]: ·
+                - img [ref=e334]
+                - text: 200 kishi
+              - generic [ref=e339]:
+                - generic [ref=e340]:
+                  - generic [ref=e341]: 1 200 000
+                  - generic [ref=e342]: so'm / soat
+                - img [ref=e343]
+    - generic [ref=e345]:
+      - generic [ref=e346]:
+        - generic [ref=e347]:
+          - generic [ref=e348]: 1 700 000
+          - generic [ref=e349]: so‘m/soat
+        - generic [ref=e350]:
+          - generic "Reyting 0 / 5" [ref=e351]:
+            - img [ref=e352]
+            - img [ref=e354]
+            - img [ref=e356]
+            - img [ref=e358]
+            - img [ref=e360]
+          - generic [ref=e362]: "0"
+      - button "Sevimlilar" [ref=e363] [cursor=pointer]:
+        - img [ref=e364]
+      - button "So‘rov qoldirish" [ref=e366] [cursor=pointer]
+  - contentinfo [ref=e367]:
+    - generic:
+      - img
+    - generic [ref=e368]:
+      - generic [ref=e369]:
+        - link "getspace" [ref=e370] [cursor=pointer]:
+          - /url: /uz
+        - paragraph [ref=e371]: Toshkentda tadbir joylarini topish va bron qilish platformasi. 200 dan ortiq tekshirilgan joylar.
+        - generic [ref=e372]:
+          - link "hello@getspace.uz" [ref=e373] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e375] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e376]:
+        - generic [ref=e377]:
+          - heading "Joylar" [level=4] [ref=e378]
+          - generic [ref=e379]:
+            - link "Banket zallari" [ref=e380] [cursor=pointer]:
+              - /url: "#"
+            - link "Loftlar" [ref=e381] [cursor=pointer]:
+              - /url: "#"
+            - link "Terrasalar" [ref=e382] [cursor=pointer]:
+              - /url: "#"
+            - link "Konferensiya zallari" [ref=e383] [cursor=pointer]:
+              - /url: "#"
+            - link "Fotostudiyalar" [ref=e384] [cursor=pointer]:
+              - /url: "#"
+            - link "Bog'lar" [ref=e385] [cursor=pointer]:
+              - /url: "#"
+            - link "Restoranlar" [ref=e386] [cursor=pointer]:
+              - /url: "#"
+            - link "Kovorkinglar" [ref=e387] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e388]:
+          - heading "Kompaniya" [level=4] [ref=e389]
+          - list [ref=e390]:
+            - listitem [ref=e391]:
+              - link "Biz haqimizda" [ref=e392] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e393]:
+              - link "Blog" [ref=e394] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e395]:
+              - link "Hamkorlarga" [ref=e396] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e397]:
+              - link "Reklama" [ref=e398] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e399]:
+          - heading "Qo'llab-quvvatlash" [level=4] [ref=e400]
+          - list [ref=e401]:
+            - listitem [ref=e402]:
+              - link "Yordam" [ref=e403] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e404]:
+              - link "Kontaktlar" [ref=e405] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e406]:
+              - link "Shartlar" [ref=e407] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e408]:
+              - link "Maxfiylik" [ref=e409] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e411]:
+      - generic [ref=e412]:
+        - generic [ref=e413]: © 2026 getspace.uz
+        - generic [ref=e414]: Toshkent, O'zbekiston
+      - generic [ref=e415]:
+        - link "Telegram" [ref=e416] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e417]
+        - link "Instagram" [ref=e419] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e420]
+  - button "Chatni ochish" [ref=e423] [cursor=pointer]:
+    - img [ref=e424]
+  - alert [ref=e426]

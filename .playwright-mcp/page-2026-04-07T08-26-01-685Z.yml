@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /ru
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Организаторы" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Услуги" [ref=e8] [cursor=pointer]:
+          - /url: /ru/services
+        - link "Блог" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Сменить язык" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: ru
+        - button "Избранное" [ref=e16] [cursor=pointer]:
+          - img [ref=e17]
+        - link "+998 99 446 80 80" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e20]
+          - generic [ref=e22]: +998 99 446 80 80
+  - generic [ref=e24]:
+    - heading "Площадки в Ташкенте" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - button "Вместимость" [ref=e29] [cursor=pointer]:
+        - text: Вместимость
+        - img [ref=e30]
+      - generic [ref=e33]:
+        - button "Рекомендуемые" [ref=e34] [cursor=pointer]
+        - button "Сначала дешёвые" [ref=e35] [cursor=pointer]
+        - button "Сначала дорогие" [ref=e36] [cursor=pointer]
+        - button "По рейтингу" [ref=e37] [cursor=pointer]
+      - generic [ref=e38]:
+        - button "Карта" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+          - text: Карта
+        - button "Список" [ref=e42] [cursor=pointer]:
+          - img [ref=e43]
+          - text: Список
+  - main [ref=e49]:
+    - generic [ref=e50]:
+      - img [ref=e52]
+      - heading "Ничего не найдено" [level=3] [ref=e57]
+      - paragraph [ref=e58]: Попробуйте изменить параметры поиска
+  - contentinfo [ref=e59]:
+    - generic:
+      - img
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - link "getspace" [ref=e62] [cursor=pointer]:
+          - /url: /ru
+        - paragraph [ref=e63]: Платформа для поиска и аренды площадок в Ташкенте. Более 200 проверенных локаций.
+        - generic [ref=e64]:
+          - link "hello@getspace.uz" [ref=e65] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e67] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "Площадки" [level=4] [ref=e70]
+          - generic [ref=e71]:
+            - link "Банкетные залы" [ref=e72] [cursor=pointer]:
+              - /url: "#"
+            - link "Лофты" [ref=e73] [cursor=pointer]:
+              - /url: "#"
+            - link "Террасы" [ref=e74] [cursor=pointer]:
+              - /url: "#"
+            - link "Конференц-залы" [ref=e75] [cursor=pointer]:
+              - /url: "#"
+            - link "Фотостудии" [ref=e76] [cursor=pointer]:
+              - /url: "#"
+            - link "Сады" [ref=e77] [cursor=pointer]:
+              - /url: "#"
+            - link "Рестораны" [ref=e78] [cursor=pointer]:
+              - /url: "#"
+            - link "Коворкинги" [ref=e79] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e80]:
+          - heading "Компания" [level=4] [ref=e81]
+          - list [ref=e82]:
+            - listitem [ref=e83]:
+              - link "О нас" [ref=e84] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e85]:
+              - link "Блог" [ref=e86] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e87]:
+              - link "Партнёрам" [ref=e88] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e89]:
+              - link "Реклама" [ref=e90] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e91]:
+          - heading "Поддержка" [level=4] [ref=e92]
+          - list [ref=e93]:
+            - listitem [ref=e94]:
+              - link "Помощь" [ref=e95] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e96]:
+              - link "Контакты" [ref=e97] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e98]:
+              - link "Условия" [ref=e99] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e100]:
+              - link "Конфиденциальность" [ref=e101] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - generic [ref=e105]: © 2026 getspace.uz
+        - generic [ref=e107]: Ташкент, Узбекистан
+      - generic [ref=e108]:
+        - link "Telegram" [ref=e109] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e110]
+        - link "Instagram" [ref=e112] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e113]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+        - generic:
+          - generic: getspace
+          - generic: AI помощник · онлайн
+        - button "Закрыть чат":
+          - img
+      - generic:
+        - generic:
+          - generic: Чат загружается...
+      - generic:
+        - textbox "Напишите сообщение…"
+        - button "Отправить" [disabled]:
+          - img
+  - button "Открыть чат" [ref=e116] [cursor=pointer]:
+    - img [ref=e117]
+  - alert [ref=e119]

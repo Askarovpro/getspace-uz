@@ -1,0 +1,700 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - generic [ref=e6]:
+        - button "Tilni almashtirish" [ref=e7] [cursor=pointer]:
+          - img [ref=e8]
+          - generic [ref=e11]: uz
+        - link [ref=e12] [cursor=pointer]:
+          - /url: tel:+998994468080
+          - img [ref=e13]
+        - button "Menyu" [ref=e15] [cursor=pointer]:
+          - img [ref=e16]
+  - generic [ref=e18]:
+    - heading "Toshkentdagi tadbir joylari" [level=1] [ref=e19]
+    - generic [ref=e20]:
+      - button "Filtrlar" [ref=e21] [cursor=pointer]:
+        - img [ref=e22]
+        - text: Filtrlar
+      - generic [ref=e23]:
+        - button "Tavsiya etilgan" [ref=e24] [cursor=pointer]
+        - button "Avval arzon" [ref=e25] [cursor=pointer]
+        - button "Avval qimmat" [ref=e26] [cursor=pointer]
+        - button "Reyting bo‘yicha" [ref=e27] [cursor=pointer]
+  - generic [ref=e401]:
+    - generic [ref=e404]:
+      - generic [ref=e406]:
+        - generic:
+          - button "Keyboard shortcuts"
+        - region "Map" [ref=e407]
+        - generic [ref=e408]:
+          - generic [ref=e446]:
+            - generic:
+              - generic:
+                - link "1 700 000" [ref=e450] [cursor=pointer]:
+                  - /url: /uz/joylar/event-zone-premium-em200-23
+                  - generic [ref=e451]: 1 700 000
+                - link "300 000" [ref=e455] [cursor=pointer]:
+                  - /url: /uz/joylar/seminar-room-em25-25
+                  - generic [ref=e456]: 300 000
+                - link "1 300 000" [ref=e460] [cursor=pointer]:
+                  - /url: /uz/joylar/event-zone-em250-26
+                  - generic [ref=e461]: 1 300 000
+                - generic [ref=e464]:
+                  - link "1 200 000" [ref=e465] [cursor=pointer]:
+                    - /url: /uz/joylar/event-zone-vip-em200-27
+                    - generic [ref=e466]: 1 200 000
+                  - generic [ref=e1278]:
+                    - generic [ref=e1279]: Event Zone VIP (EM200)
+                    - generic [ref=e1280]: EduMaster Eventzone
+                    - generic [ref=e1281]:
+                      - img [ref=e1282]
+                      - generic [ref=e1284]: "0"
+                      - generic [ref=e1285]: · 185 m² · 3 m
+                - link "700 000" [ref=e470] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-zone-em80-29
+                  - generic [ref=e471]: 700 000
+                - link "700 000" [ref=e475] [cursor=pointer]:
+                  - /url: /uz/joylar/lecture-room-em120-30
+                  - generic [ref=e476]: 700 000
+                - link "700 000" [ref=e480] [cursor=pointer]:
+                  - /url: /uz/joylar/teaching-room-em100-31
+                  - generic [ref=e481]: 700 000
+                - link "300 000" [ref=e485] [cursor=pointer]:
+                  - /url: /uz/joylar/classroom-em30
+                  - generic [ref=e486]: 300 000
+                - link "500 000" [ref=e490] [cursor=pointer]:
+                  - /url: /uz/joylar/training-room-em48-33
+                  - generic [ref=e491]: 500 000
+                - link "700 000" [ref=e495] [cursor=pointer]:
+                  - /url: /uz/joylar/diplomat-university-du170-34
+                  - generic [ref=e496]: 700 000
+                - link "700 000" [ref=e500] [cursor=pointer]:
+                  - /url: /uz/joylar/second-hall-idu60-35
+                  - generic [ref=e501]: 700 000
+                - link "700 000" [ref=e505] [cursor=pointer]:
+                  - /url: /uz/joylar/learning-hub-idu60-36
+                  - generic [ref=e506]: 700 000
+                - link "800 000" [ref=e510] [cursor=pointer]:
+                  - /url: /uz/joylar/main-room-idu80-37
+                  - generic [ref=e511]: 800 000
+                - link "1 000 000" [ref=e515] [cursor=pointer]:
+                  - /url: /uz/joylar/summit-hall-cs80-38
+                  - generic [ref=e516]: 1 000 000
+                - link "350 000" [ref=e520] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-samarkand-rz100-39
+                  - generic [ref=e521]: 350 000
+                - link "200 000" [ref=e525] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-meeting-hall-bukhara-rz30-40
+                  - generic [ref=e526]: 200 000
+                - link "1 650 000" [ref=e530] [cursor=pointer]:
+                  - /url: /uz/joylar/grand-ballroom-hall-cp380-41
+                  - generic [ref=e531]: 1 650 000
+                - link "540 000" [ref=e535] [cursor=pointer]:
+                  - /url: /uz/joylar/marrakesh-hall-cp40-43
+                  - generic [ref=e536]: 540 000
+                - link "810 000" [ref=e540] [cursor=pointer]:
+                  - /url: /uz/joylar/tashkent-hall-cp60-47
+                  - generic [ref=e541]: 810 000
+                - link "8 000 000" [ref=e545] [cursor=pointer]:
+                  - /url: /uz/joylar/yangi-toshkent-conference-hall-tc400
+                  - generic [ref=e546]: 8 000 000
+                - link "2 000 000" [ref=e550] [cursor=pointer]:
+                  - /url: /uz/joylar/silk-road-pm220-49
+                  - generic [ref=e551]: 2 000 000
+          - iframe [ref=e553]:
+            
+          - link "Open this area in Google Maps (opens a new window)" [ref=e555] [cursor=pointer]:
+            - /url: https://maps.google.com/maps?ll=41.336695,69.335827&z=11&t=m&hl=en&gl=US&mapclient=apiv3
+            - img "Google" [ref=e557]
+          - generic [ref=e558]:
+            - button "Keyboard shortcuts" [ref=e564] [cursor=pointer]
+            - generic [ref=e569]: Map data ©2026
+            - link "Terms (opens in new tab)" [ref=e574] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en_US/help/terms_maps.html
+              - text: Terms
+            - link "Report a map error" [ref=e579] [cursor=pointer]:
+              - /url: https://www.google.com/maps/@41.3366946,69.335827,11z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+      - generic:
+        - generic:
+          - generic: Toshkent
+          - generic: 21 joy
+      - generic [ref=e580]:
+        - generic [ref=e581]:
+          - button "Kattalashtirish" [ref=e582] [cursor=pointer]:
+            - img [ref=e583]
+          - button "Kichraytirish" [ref=e585] [cursor=pointer]:
+            - img [ref=e586]
+        - button "Hammasini ko'rsatish" [ref=e587] [cursor=pointer]:
+          - img [ref=e588]
+    - button "Xaritani yopish" [ref=e591] [cursor=pointer]:
+      - img [ref=e592]
+      - text: Ro‘yxat
+    - generic [ref=e597]:
+      - button "21 ta joy" [active] [ref=e598] [cursor=pointer]:
+        - generic [ref=e600]:
+          - generic [ref=e602]: 21 ta joy
+          - img [ref=e603]
+      - generic [ref=e605]:
+        - link "Event Zone Premium (EM200) 5 rasm Event Zone Premium (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 177 m² 1 700 000so‘m" [ref=e607] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-premium-em200-23
+          - generic [ref=e609]:
+            - img "Event Zone Premium (EM200)" [ref=e610]
+            - generic [ref=e611]:
+              - img [ref=e612]
+              - text: 5 rasm
+          - generic [ref=e616]:
+            - generic [ref=e617]:
+              - heading "Event Zone Premium (EM200)" [level=4] [ref=e618]
+              - generic [ref=e619]:
+                - img [ref=e620]
+                - generic [ref=e623]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e624]:
+              - generic [ref=e625]:
+                - generic [ref=e626]:
+                  - img [ref=e627]
+                  - generic [ref=e629]: "0"
+                - generic [ref=e630]: ·
+                - generic [ref=e631]:
+                  - img [ref=e632]
+                  - text: 177 m²
+              - generic [ref=e637]: 1 700 000so‘m
+        - link "Seminar Room (EM25) 4 rasm Seminar Room (EM25) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 55 m² 300 000so‘m" [ref=e639] [cursor=pointer]:
+          - /url: /uz/joylar/seminar-room-em25-25
+          - generic [ref=e641]:
+            - img "Seminar Room (EM25)" [ref=e642]
+            - generic [ref=e643]:
+              - img [ref=e644]
+              - text: 4 rasm
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - heading "Seminar Room (EM25)" [level=4] [ref=e650]
+              - generic [ref=e651]:
+                - img [ref=e652]
+                - generic [ref=e655]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e656]:
+              - generic [ref=e657]:
+                - generic [ref=e658]:
+                  - img [ref=e659]
+                  - generic [ref=e661]: "0"
+                - generic [ref=e662]: ·
+                - generic [ref=e663]:
+                  - img [ref=e664]
+                  - text: 55 m²
+              - generic [ref=e669]: 300 000so‘m
+        - link "Event Zone (EM250) 6 rasm Event Zone (EM250) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 210 m² 1 300 000so‘m" [ref=e671] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-em250-26
+          - generic [ref=e673]:
+            - img "Event Zone (EM250)" [ref=e674]
+            - generic [ref=e675]:
+              - img [ref=e676]
+              - text: 6 rasm
+          - generic [ref=e680]:
+            - generic [ref=e681]:
+              - heading "Event Zone (EM250)" [level=4] [ref=e682]
+              - generic [ref=e683]:
+                - img [ref=e684]
+                - generic [ref=e687]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e688]:
+              - generic [ref=e689]:
+                - generic [ref=e690]:
+                  - img [ref=e691]
+                  - generic [ref=e693]: "0"
+                - generic [ref=e694]: ·
+                - generic [ref=e695]:
+                  - img [ref=e696]
+                  - text: 210 m²
+              - generic [ref=e701]: 1 300 000so‘m
+        - link "Event Zone VIP (EM200) 5 rasm Event Zone VIP (EM200) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 185 m² 1 200 000so‘m" [ref=e703] [cursor=pointer]:
+          - /url: /uz/joylar/event-zone-vip-em200-27
+          - generic [ref=e705]:
+            - img "Event Zone VIP (EM200)" [ref=e706]
+            - generic [ref=e707]:
+              - img [ref=e708]
+              - text: 5 rasm
+          - generic [ref=e712]:
+            - generic [ref=e713]:
+              - heading "Event Zone VIP (EM200)" [level=4] [ref=e714]
+              - generic [ref=e715]:
+                - img [ref=e716]
+                - generic [ref=e719]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e720]:
+              - generic [ref=e721]:
+                - generic [ref=e722]:
+                  - img [ref=e723]
+                  - generic [ref=e725]: "0"
+                - generic [ref=e726]: ·
+                - generic [ref=e727]:
+                  - img [ref=e728]
+                  - text: 185 m²
+              - generic [ref=e733]: 1 200 000so‘m
+        - link "Conference Zone (EM80) 5 rasm Conference Zone (EM80) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 140 m² 700 000so‘m" [ref=e735] [cursor=pointer]:
+          - /url: /uz/joylar/conference-zone-em80-29
+          - generic [ref=e737]:
+            - img "Conference Zone (EM80)" [ref=e738]
+            - generic [ref=e739]:
+              - img [ref=e740]
+              - text: 5 rasm
+          - generic [ref=e744]:
+            - generic [ref=e745]:
+              - heading "Conference Zone (EM80)" [level=4] [ref=e746]
+              - generic [ref=e747]:
+                - img [ref=e748]
+                - generic [ref=e751]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e752]:
+              - generic [ref=e753]:
+                - generic [ref=e754]:
+                  - img [ref=e755]
+                  - generic [ref=e757]: "0"
+                - generic [ref=e758]: ·
+                - generic [ref=e759]:
+                  - img [ref=e760]
+                  - text: 140 m²
+              - generic [ref=e765]: 700 000so‘m
+        - link "Lecture Room (EM120) 4 rasm Lecture Room (EM120) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3 0 · 150 m² 700 000so‘m" [ref=e767] [cursor=pointer]:
+          - /url: /uz/joylar/lecture-room-em120-30
+          - generic [ref=e769]:
+            - img "Lecture Room (EM120)" [ref=e770]
+            - generic [ref=e771]:
+              - img [ref=e772]
+              - text: 4 rasm
+          - generic [ref=e776]:
+            - generic [ref=e777]:
+              - heading "Lecture Room (EM120)" [level=4] [ref=e778]
+              - generic [ref=e779]:
+                - img [ref=e780]
+                - generic [ref=e783]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор 3
+            - generic [ref=e784]:
+              - generic [ref=e785]:
+                - generic [ref=e786]:
+                  - img [ref=e787]
+                  - generic [ref=e789]: "0"
+                - generic [ref=e790]: ·
+                - generic [ref=e791]:
+                  - img [ref=e792]
+                  - text: 150 m²
+              - generic [ref=e797]: 700 000so‘m
+        - link "Teaching Room (EM100) 5 rasm Teaching Room (EM100) Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24 0 · 145 m² 700 000so‘m" [ref=e799] [cursor=pointer]:
+          - /url: /uz/joylar/teaching-room-em100-31
+          - generic [ref=e801]:
+            - img "Teaching Room (EM100)" [ref=e802]
+            - generic [ref=e803]:
+              - img [ref=e804]
+              - text: 5 rasm
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - heading "Teaching Room (EM100)" [level=4] [ref=e810]
+              - generic [ref=e811]:
+                - img [ref=e812]
+                - generic [ref=e815]: Uzbekistan, Tashkent, Chilanzar District, Navbahor passage 3, 24
+            - generic [ref=e816]:
+              - generic [ref=e817]:
+                - generic [ref=e818]:
+                  - img [ref=e819]
+                  - generic [ref=e821]: "0"
+                - generic [ref=e822]: ·
+                - generic [ref=e823]:
+                  - img [ref=e824]
+                  - text: 145 m²
+              - generic [ref=e829]: 700 000so‘m
+        - link "Classroom (EM30) 6 rasm Classroom (EM30) Toshkent sh., Chilonzor tumani, Bunyodkor shoh ko'chasi, 3 uy 0 · 55 m² 300 000so‘m" [ref=e831] [cursor=pointer]:
+          - /url: /uz/joylar/classroom-em30
+          - generic [ref=e833]:
+            - img "Classroom (EM30)" [ref=e834]
+            - generic [ref=e835]:
+              - img [ref=e836]
+              - text: 6 rasm
+          - generic [ref=e840]:
+            - generic [ref=e841]:
+              - heading "Classroom (EM30)" [level=4] [ref=e842]
+              - generic [ref=e843]:
+                - img [ref=e844]
+                - generic [ref=e847]: Toshkent sh., Chilonzor tumani, Bunyodkor shoh ko'chasi, 3 uy
+            - generic [ref=e848]:
+              - generic [ref=e849]:
+                - generic [ref=e850]:
+                  - img [ref=e851]
+                  - generic [ref=e853]: "0"
+                - generic [ref=e854]: ·
+                - generic [ref=e855]:
+                  - img [ref=e856]
+                  - text: 55 m²
+              - generic [ref=e861]: 300 000so‘m
+        - link "Training Room (EM48) 5 rasm Training Room (EM48) г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3 0 · 100 m² 500 000so‘m" [ref=e863] [cursor=pointer]:
+          - /url: /uz/joylar/training-room-em48-33
+          - generic [ref=e865]:
+            - img "Training Room (EM48)" [ref=e866]
+            - generic [ref=e867]:
+              - img [ref=e868]
+              - text: 5 rasm
+          - generic [ref=e872]:
+            - generic [ref=e873]:
+              - heading "Training Room (EM48)" [level=4] [ref=e874]
+              - generic [ref=e875]:
+                - img [ref=e876]
+                - generic [ref=e879]: г. Ташкент, Чиланзарский р-н, проспект Бунёдкор дом 3
+            - generic [ref=e880]:
+              - generic [ref=e881]:
+                - generic [ref=e882]:
+                  - img [ref=e883]
+                  - generic [ref=e885]: "0"
+                - generic [ref=e886]: ·
+                - generic [ref=e887]:
+                  - img [ref=e888]
+                  - text: 100 m²
+              - generic [ref=e893]: 500 000so‘m
+        - link "Diplomat University (DU170) 4 rasm Diplomat University (DU170) г. Ташкент, ул. Сайилгох 0 · 500 m² 700 000so‘m" [ref=e895] [cursor=pointer]:
+          - /url: /uz/joylar/diplomat-university-du170-34
+          - generic [ref=e897]:
+            - img "Diplomat University (DU170)" [ref=e898]
+            - generic [ref=e899]:
+              - img [ref=e900]
+              - text: 4 rasm
+          - generic [ref=e904]:
+            - generic [ref=e905]:
+              - heading "Diplomat University (DU170)" [level=4] [ref=e906]
+              - generic [ref=e907]:
+                - img [ref=e908]
+                - generic [ref=e911]: г. Ташкент, ул. Сайилгох
+            - generic [ref=e912]:
+              - generic [ref=e913]:
+                - generic [ref=e914]:
+                  - img [ref=e915]
+                  - generic [ref=e917]: "0"
+                - generic [ref=e918]: ·
+                - generic [ref=e919]:
+                  - img [ref=e920]
+                  - text: 500 m²
+              - generic [ref=e925]: 700 000so‘m
+        - link "Second Hall (IDU60) 5 rasm Second Hall (IDU60) г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31 0 · 98 m² 700 000so‘m" [ref=e927] [cursor=pointer]:
+          - /url: /uz/joylar/second-hall-idu60-35
+          - generic [ref=e929]:
+            - img "Second Hall (IDU60)" [ref=e930]
+            - generic [ref=e931]:
+              - img [ref=e932]
+              - text: 5 rasm
+          - generic [ref=e936]:
+            - generic [ref=e937]:
+              - heading "Second Hall (IDU60)" [level=4] [ref=e938]
+              - generic [ref=e939]:
+                - img [ref=e940]
+                - generic [ref=e943]: г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31
+            - generic [ref=e944]:
+              - generic [ref=e945]:
+                - generic [ref=e946]:
+                  - img [ref=e947]
+                  - generic [ref=e949]: "0"
+                - generic [ref=e950]: ·
+                - generic [ref=e951]:
+                  - img [ref=e952]
+                  - text: 98 m²
+              - generic [ref=e957]: 700 000so‘m
+        - link "Learning Hub (IDU60) 4 rasm Learning Hub (IDU60) г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31 0 · 108 m² 700 000so‘m" [ref=e959] [cursor=pointer]:
+          - /url: /uz/joylar/learning-hub-idu60-36
+          - generic [ref=e961]:
+            - img "Learning Hub (IDU60)" [ref=e962]
+            - generic [ref=e963]:
+              - img [ref=e964]
+              - text: 4 rasm
+          - generic [ref=e968]:
+            - generic [ref=e969]:
+              - heading "Learning Hub (IDU60)" [level=4] [ref=e970]
+              - generic [ref=e971]:
+                - img [ref=e972]
+                - generic [ref=e975]: г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31
+            - generic [ref=e976]:
+              - generic [ref=e977]:
+                - generic [ref=e978]:
+                  - img [ref=e979]
+                  - generic [ref=e981]: "0"
+                - generic [ref=e982]: ·
+                - generic [ref=e983]:
+                  - img [ref=e984]
+                  - text: 108 m²
+              - generic [ref=e989]: 700 000so‘m
+        - link "Main Room (IDU80) 4 rasm Main Room (IDU80) г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31 0 · 109 m² 800 000so‘m" [ref=e991] [cursor=pointer]:
+          - /url: /uz/joylar/main-room-idu80-37
+          - generic [ref=e993]:
+            - img "Main Room (IDU80)" [ref=e994]
+            - generic [ref=e995]:
+              - img [ref=e996]
+              - text: 4 rasm
+          - generic [ref=e1000]:
+            - generic [ref=e1001]:
+              - heading "Main Room (IDU80)" [level=4] [ref=e1002]
+              - generic [ref=e1003]:
+                - img [ref=e1004]
+                - generic [ref=e1007]: г. Ташкент, Мирзо-Улугбекский р-н, Аккурган 31
+            - generic [ref=e1008]:
+              - generic [ref=e1009]:
+                - generic [ref=e1010]:
+                  - img [ref=e1011]
+                  - generic [ref=e1013]: "0"
+                - generic [ref=e1014]: ·
+                - generic [ref=e1015]:
+                  - img [ref=e1016]
+                  - text: 109 m²
+              - generic [ref=e1021]: 800 000so‘m
+        - link "Summit Hall (CS80) 4 rasm Summit Hall (CS80) г. Ташкент, Юнусабадский район, Юнусабадский жилой массив, 12-мавзе, 20А 0 · 130 m² 1 000 000so‘m" [ref=e1023] [cursor=pointer]:
+          - /url: /uz/joylar/summit-hall-cs80-38
+          - generic [ref=e1025]:
+            - img "Summit Hall (CS80)" [ref=e1026]
+            - generic [ref=e1027]:
+              - img [ref=e1028]
+              - text: 4 rasm
+          - generic [ref=e1032]:
+            - generic [ref=e1033]:
+              - heading "Summit Hall (CS80)" [level=4] [ref=e1034]
+              - generic [ref=e1035]:
+                - img [ref=e1036]
+                - generic [ref=e1039]: г. Ташкент, Юнусабадский район, Юнусабадский жилой массив, 12-мавзе, 20А
+            - generic [ref=e1040]:
+              - generic [ref=e1041]:
+                - generic [ref=e1042]:
+                  - img [ref=e1043]
+                  - generic [ref=e1045]: "0"
+                - generic [ref=e1046]: ·
+                - generic [ref=e1047]:
+                  - img [ref=e1048]
+                  - text: 130 m²
+              - generic [ref=e1053]: 1 000 000so‘m
+        - link "Conference Hall Samarkand (RZ100) 5 rasm Conference Hall Samarkand (RZ100) г. Ташкент, Мирзо Улугбекский р-н, Кибрайская ул. 73 0 · 182 m² 350 000so‘m" [ref=e1055] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-samarkand-rz100-39
+          - generic [ref=e1057]:
+            - img "Conference Hall Samarkand (RZ100)" [ref=e1058]
+            - generic [ref=e1059]:
+              - img [ref=e1060]
+              - text: 5 rasm
+          - generic [ref=e1064]:
+            - generic [ref=e1065]:
+              - heading "Conference Hall Samarkand (RZ100)" [level=4] [ref=e1066]
+              - generic [ref=e1067]:
+                - img [ref=e1068]
+                - generic [ref=e1071]: г. Ташкент, Мирзо Улугбекский р-н, Кибрайская ул. 73
+            - generic [ref=e1072]:
+              - generic [ref=e1073]:
+                - generic [ref=e1074]:
+                  - img [ref=e1075]
+                  - generic [ref=e1077]: "0"
+                - generic [ref=e1078]: ·
+                - generic [ref=e1079]:
+                  - img [ref=e1080]
+                  - text: 182 m²
+              - generic [ref=e1085]: 350 000so‘m
+        - link "Conference & Meeting Hall Bukhara (RZ30) 5 rasm Conference & Meeting Hall Bukhara (RZ30) г. Ташкент, Мирзо Улугбекский р-н, Кибрайская ул. 73 0 · 42 m² 200 000so‘m" [ref=e1087] [cursor=pointer]:
+          - /url: /uz/joylar/conference-meeting-hall-bukhara-rz30-40
+          - generic [ref=e1089]:
+            - img "Conference & Meeting Hall Bukhara (RZ30)" [ref=e1090]
+            - generic [ref=e1091]:
+              - img [ref=e1092]
+              - text: 5 rasm
+          - generic [ref=e1096]:
+            - generic [ref=e1097]:
+              - heading "Conference & Meeting Hall Bukhara (RZ30)" [level=4] [ref=e1098]
+              - generic [ref=e1099]:
+                - img [ref=e1100]
+                - generic [ref=e1103]: г. Ташкент, Мирзо Улугбекский р-н, Кибрайская ул. 73
+            - generic [ref=e1104]:
+              - generic [ref=e1105]:
+                - generic [ref=e1106]:
+                  - img [ref=e1107]
+                  - generic [ref=e1109]: "0"
+                - generic [ref=e1110]: ·
+                - generic [ref=e1111]:
+                  - img [ref=e1112]
+                  - text: 42 m²
+              - generic [ref=e1117]: 200 000so‘m
+        - link "Grand Ballroom Hall (CP380) 5 rasm Grand Ballroom Hall (CP380) г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15 0 · 310 m² 1 650 000so‘m" [ref=e1119] [cursor=pointer]:
+          - /url: /uz/joylar/grand-ballroom-hall-cp380-41
+          - generic [ref=e1121]:
+            - img "Grand Ballroom Hall (CP380)" [ref=e1122]
+            - generic [ref=e1123]:
+              - img [ref=e1124]
+              - text: 5 rasm
+          - generic [ref=e1128]:
+            - generic [ref=e1129]:
+              - heading "Grand Ballroom Hall (CP380)" [level=4] [ref=e1130]
+              - generic [ref=e1131]:
+                - img [ref=e1132]
+                - generic [ref=e1135]: г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15
+            - generic [ref=e1136]:
+              - generic [ref=e1137]:
+                - generic [ref=e1138]:
+                  - img [ref=e1139]
+                  - generic [ref=e1141]: "0"
+                - generic [ref=e1142]: ·
+                - generic [ref=e1143]:
+                  - img [ref=e1144]
+                  - text: 310 m²
+              - generic [ref=e1149]: 1 650 000so‘m
+        - link "Marrakesh Hall (CP40) 3 rasm Marrakesh Hall (CP40) г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15 0 · 146 m² 540 000so‘m" [ref=e1151] [cursor=pointer]:
+          - /url: /uz/joylar/marrakesh-hall-cp40-43
+          - generic [ref=e1153]:
+            - img "Marrakesh Hall (CP40)" [ref=e1154]
+            - generic [ref=e1155]:
+              - img [ref=e1156]
+              - text: 3 rasm
+          - generic [ref=e1160]:
+            - generic [ref=e1161]:
+              - heading "Marrakesh Hall (CP40)" [level=4] [ref=e1162]
+              - generic [ref=e1163]:
+                - img [ref=e1164]
+                - generic [ref=e1167]: г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15
+            - generic [ref=e1168]:
+              - generic [ref=e1169]:
+                - generic [ref=e1170]:
+                  - img [ref=e1171]
+                  - generic [ref=e1173]: "0"
+                - generic [ref=e1174]: ·
+                - generic [ref=e1175]:
+                  - img [ref=e1176]
+                  - text: 146 m²
+              - generic [ref=e1181]: 540 000so‘m
+        - link "Tashkent Hall (CP60) 1 rasm Tashkent Hall (CP60) г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15 0 · 74 m² 810 000so‘m" [ref=e1183] [cursor=pointer]:
+          - /url: /uz/joylar/tashkent-hall-cp60-47
+          - generic [ref=e1185]:
+            - img "Tashkent Hall (CP60)" [ref=e1186]
+            - generic [ref=e1187]:
+              - img [ref=e1188]
+              - text: 1 rasm
+          - generic [ref=e1192]:
+            - generic [ref=e1193]:
+              - heading "Tashkent Hall (CP60)" [level=4] [ref=e1194]
+              - generic [ref=e1195]:
+                - img [ref=e1196]
+                - generic [ref=e1199]: г. Ташкент, Юнусабадский р-н, ул. Амира Тимура 15
+            - generic [ref=e1200]:
+              - generic [ref=e1201]:
+                - generic [ref=e1202]:
+                  - img [ref=e1203]
+                  - generic [ref=e1205]: "0"
+                - generic [ref=e1206]: ·
+                - generic [ref=e1207]:
+                  - img [ref=e1208]
+                  - text: 74 m²
+              - generic [ref=e1213]: 810 000so‘m
+        - link "Yangi Toshkent Conference Hall (TC400) 2 rasm Yangi Toshkent Conference Hall (TC400) Uzbekistan, Tashkent, Mirzo Ulugbek District, Mahmudxo‘ja Behbudiy 2-tor ko‘chasi, 16 0 · 470 m² 8 000 000so‘m" [ref=e1215] [cursor=pointer]:
+          - /url: /uz/joylar/yangi-toshkent-conference-hall-tc400
+          - generic [ref=e1217]:
+            - img "Yangi Toshkent Conference Hall (TC400)" [ref=e1218]
+            - generic [ref=e1219]:
+              - img [ref=e1220]
+              - text: 2 rasm
+          - generic [ref=e1224]:
+            - generic [ref=e1225]:
+              - heading "Yangi Toshkent Conference Hall (TC400)" [level=4] [ref=e1226]
+              - generic [ref=e1227]:
+                - img [ref=e1228]
+                - generic [ref=e1231]: Uzbekistan, Tashkent, Mirzo Ulugbek District, Mahmudxo‘ja Behbudiy 2-tor ko‘chasi, 16
+            - generic [ref=e1232]:
+              - generic [ref=e1233]:
+                - generic [ref=e1234]:
+                  - img [ref=e1235]
+                  - generic [ref=e1237]: "0"
+                - generic [ref=e1238]: ·
+                - generic [ref=e1239]:
+                  - img [ref=e1240]
+                  - text: 470 m²
+              - generic [ref=e1245]: 8 000 000so‘m
+        - link "Silk Road (PM220) 5 rasm Silk Road (PM220) г. Ташкент, Мирзо-Улугбекский р-н, улица Бойкургон, 2 0 · 217 m² 2 000 000so‘m" [ref=e1247] [cursor=pointer]:
+          - /url: /uz/joylar/silk-road-pm220-49
+          - generic [ref=e1249]:
+            - img "Silk Road (PM220)" [ref=e1250]
+            - generic [ref=e1251]:
+              - img [ref=e1252]
+              - text: 5 rasm
+          - generic [ref=e1256]:
+            - generic [ref=e1257]:
+              - heading "Silk Road (PM220)" [level=4] [ref=e1258]
+              - generic [ref=e1259]:
+                - img [ref=e1260]
+                - generic [ref=e1263]: г. Ташкент, Мирзо-Улугбекский р-н, улица Бойкургон, 2
+            - generic [ref=e1264]:
+              - generic [ref=e1265]:
+                - generic [ref=e1266]:
+                  - img [ref=e1267]
+                  - generic [ref=e1269]: "0"
+                - generic [ref=e1270]: ·
+                - generic [ref=e1271]:
+                  - img [ref=e1272]
+                  - text: 217 m²
+              - generic [ref=e1277]: 2 000 000so‘m
+  - contentinfo [ref=e332]:
+    - generic:
+      - img
+    - generic [ref=e333]:
+      - generic [ref=e334]:
+        - link "getspace" [ref=e335] [cursor=pointer]:
+          - /url: /uz
+        - paragraph [ref=e336]: Toshkentda tadbir joylarini topish va bron qilish platformasi. 200 dan ortiq tekshirilgan joylar.
+        - generic [ref=e337]:
+          - link "hello@getspace.uz" [ref=e338] [cursor=pointer]:
+            - /url: mailto:hello@getspace.uz
+            - text: hello@getspace.uz
+          - link "+998 99 446-80-80" [ref=e340] [cursor=pointer]:
+            - /url: tel:+998994468080
+      - generic [ref=e341]:
+        - generic [ref=e342]:
+          - heading "Joylar" [level=4] [ref=e343]
+          - generic [ref=e344]:
+            - link "Banket zallari" [ref=e345] [cursor=pointer]:
+              - /url: "#"
+            - link "Loftlar" [ref=e346] [cursor=pointer]:
+              - /url: "#"
+            - link "Terrasalar" [ref=e347] [cursor=pointer]:
+              - /url: "#"
+            - link "Konferensiya zallari" [ref=e348] [cursor=pointer]:
+              - /url: "#"
+            - link "Fotostudiyalar" [ref=e349] [cursor=pointer]:
+              - /url: "#"
+            - link "Bog'lar" [ref=e350] [cursor=pointer]:
+              - /url: "#"
+            - link "Restoranlar" [ref=e351] [cursor=pointer]:
+              - /url: "#"
+            - link "Kovorkinglar" [ref=e352] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e353]:
+          - heading "Kompaniya" [level=4] [ref=e354]
+          - list [ref=e355]:
+            - listitem [ref=e356]:
+              - link "Biz haqimizda" [ref=e357] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e358]:
+              - link "Blog" [ref=e359] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e360]:
+              - link "Hamkorlarga" [ref=e361] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e362]:
+              - link "Reklama" [ref=e363] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e364]:
+          - heading "Qo'llab-quvvatlash" [level=4] [ref=e365]
+          - list [ref=e366]:
+            - listitem [ref=e367]:
+              - link "Yordam" [ref=e368] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e369]:
+              - link "Kontaktlar" [ref=e370] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e371]:
+              - link "Shartlar" [ref=e372] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e373]:
+              - link "Maxfiylik" [ref=e374] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - generic [ref=e378]: © 2026 getspace.uz
+        - generic [ref=e379]: Toshkent, O'zbekiston
+      - generic [ref=e380]:
+        - link "Telegram" [ref=e381] [cursor=pointer]:
+          - /url: https://t.me/getspace_uz
+          - img [ref=e382]
+        - link "Instagram" [ref=e384] [cursor=pointer]:
+          - /url: https://instagram.com/getspace.uz
+          - img [ref=e385]
+  - alert [ref=e391]

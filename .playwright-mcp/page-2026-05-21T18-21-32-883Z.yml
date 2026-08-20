@@ -1,0 +1,657 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "getspace" [ref=e4] [cursor=pointer]:
+        - /url: /uz
+        - generic [ref=e5]: getspace
+      - navigation [ref=e6]:
+        - link "Tashkilotchilar" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Xizmatlar" [ref=e8] [cursor=pointer]:
+          - /url: /uz/services
+        - link "Blog" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e10]:
+        - button "Tilni almashtirish" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: uz
+        - link "Sevimlilar" [ref=e16] [cursor=pointer]:
+          - /url: /uz#favorites
+          - img [ref=e17]
+        - link "+998 77 060 90 90" [ref=e19] [cursor=pointer]:
+          - /url: tel:+998770609090
+          - img [ref=e20]
+          - generic [ref=e22]: +998 77 060 90 90
+  - generic [ref=e24]:
+    - heading "Toshkentdagi tadbir joylari" [level=1] [ref=e25]
+    - generic [ref=e26]:
+      - button "Filtrlar" [ref=e27] [cursor=pointer]:
+        - img [ref=e28]
+        - text: Filtrlar
+      - generic [ref=e29]:
+        - button "Narx" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - generic [ref=e35]: Narx
+          - img [ref=e36]
+        - button "Sig‘imi" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+          - generic [ref=e45]: Sig‘imi
+          - img [ref=e46]
+        - button "Tadbir" [ref=e49] [cursor=pointer]:
+          - img [ref=e50]
+          - generic [ref=e56]: Tadbir
+          - img [ref=e57]
+      - generic [ref=e59]:
+        - button "Ro‘yxat" [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+          - text: Ro‘yxat
+        - button "Aralash" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - text: Aralash
+        - button "Xarita" [ref=e69] [cursor=pointer]:
+          - img [ref=e70]
+          - text: Xarita
+    - generic [ref=e72]:
+      - button "Auditoriya" [ref=e73] [cursor=pointer]
+      - button "Konferensiya zali" [ref=e74] [cursor=pointer]
+      - button "Muzokara xonasi" [ref=e75] [cursor=pointer]
+      - button "Sinfxona" [ref=e76] [cursor=pointer]
+  - generic [ref=e77]:
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e82]: 67 ta joy
+          - generic [ref=e83]: xaritada
+        - generic [ref=e85]:
+          - button "Toshkent67" [ref=e86] [cursor=pointer]
+          - button "Samarqand3" [ref=e87] [cursor=pointer]
+          - button "Buxoro1" [ref=e88] [cursor=pointer]
+          - button "Barchasi71" [ref=e89] [cursor=pointer]
+      - generic [ref=e90]:
+        - link "Conference hall (CB12) 1 Sevimlilarga qo'shish Conference hall (CB12) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 25 m² · 12 kishi 625 000 so'm / soat" [ref=e92] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb12
+          - generic [ref=e93]:
+            - img "Conference hall (CB12) 1" [ref=e96]
+            - button "Sevimlilarga qo'shish" [ref=e97]:
+              - img [ref=e98]
+          - generic [ref=e100]:
+            - heading "Conference hall (CB12)" [level=3] [ref=e101]
+            - generic [ref=e102]:
+              - img [ref=e103]
+              - generic [ref=e106]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e107]:
+              - img [ref=e108]
+              - text: 25 m²
+              - generic [ref=e113]: ·
+              - img [ref=e114]
+              - text: 12 kishi
+            - generic [ref=e119]:
+              - generic [ref=e120]:
+                - generic [ref=e121]: 625 000
+                - generic [ref=e122]: so'm / soat
+              - img [ref=e123]
+        - link "Conference hall (CT36) 1 Conference hall (CT36) 2 Conference hall (CT36) 3 Conference hall (CT36) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CT36) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 50 m² · 36 kishi 1 500 000 so'm / soat" [ref=e126] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-ct36
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - img "Conference hall (CT36) 1" [ref=e130]
+              - img "Conference hall (CT36) 2" [ref=e132]
+              - img "Conference hall (CT36) 3" [ref=e134]
+              - img "Conference hall (CT36) 4" [ref=e136]
+            - button "Oldingi rasm" [ref=e137]:
+              - img [ref=e138]
+            - button "Keyingi rasm" [ref=e140]:
+              - img [ref=e141]
+            - button "Sevimlilarga qo'shish" [ref=e148]:
+              - img [ref=e149]
+          - generic [ref=e151]:
+            - heading "Conference hall (CT36)" [level=3] [ref=e152]
+            - generic [ref=e153]:
+              - img [ref=e154]
+              - generic [ref=e157]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e158]:
+              - img [ref=e159]
+              - text: 50 m²
+              - generic [ref=e164]: ·
+              - img [ref=e165]
+              - text: 36 kishi
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - generic [ref=e172]: 1 500 000
+                - generic [ref=e173]: so'm / soat
+              - img [ref=e174]
+        - link "Conference hall (CB42) 1 Conference hall (CB42) 2 Conference hall (CB42) 3 Conference hall (CB42) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CB42) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 55 m² · 42 kishi 1 500 000 so'm / soat" [ref=e177] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb42
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - img "Conference hall (CB42) 1" [ref=e181]
+              - img "Conference hall (CB42) 2" [ref=e183]
+              - img "Conference hall (CB42) 3" [ref=e185]
+              - img "Conference hall (CB42) 4" [ref=e187]
+            - button "Oldingi rasm" [ref=e188]:
+              - img [ref=e189]
+            - button "Keyingi rasm" [ref=e191]:
+              - img [ref=e192]
+            - button "Sevimlilarga qo'shish" [ref=e199]:
+              - img [ref=e200]
+          - generic [ref=e202]:
+            - heading "Conference hall (CB42)" [level=3] [ref=e203]
+            - generic [ref=e204]:
+              - img [ref=e205]
+              - generic [ref=e208]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e209]:
+              - img [ref=e210]
+              - text: 55 m²
+              - generic [ref=e215]: ·
+              - img [ref=e216]
+              - text: 42 kishi
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - generic [ref=e223]: 1 500 000
+                - generic [ref=e224]: so'm / soat
+              - img [ref=e225]
+        - link "Conference hall (CGB210) 1 Conference hall (CGB210) 2 Conference hall (CGB210) 3 Conference hall (CGB210) 4 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CGB210) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 240 m² · 210 kishi 3 250 000 so'm / soat" [ref=e228] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cgb210
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - img "Conference hall (CGB210) 1" [ref=e232]
+              - img "Conference hall (CGB210) 2" [ref=e234]
+              - img "Conference hall (CGB210) 3" [ref=e236]
+              - img "Conference hall (CGB210) 4" [ref=e238]
+            - button "Oldingi rasm" [ref=e239]:
+              - img [ref=e240]
+            - button "Keyingi rasm" [ref=e242]:
+              - img [ref=e243]
+            - button "Sevimlilarga qo'shish" [ref=e250]:
+              - img [ref=e251]
+          - generic [ref=e253]:
+            - heading "Conference hall (CGB210)" [level=3] [ref=e254]
+            - generic [ref=e255]:
+              - img [ref=e256]
+              - generic [ref=e259]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e260]:
+              - img [ref=e261]
+              - text: 240 m²
+              - generic [ref=e266]: ·
+              - img [ref=e267]
+              - text: 210 kishi
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - generic [ref=e274]: 3 250 000
+                - generic [ref=e275]: so'm / soat
+              - img [ref=e276]
+        - link "Conference hall (CB70) 1 Conference hall (CB70) 2 Conference hall (CB70) 3 Conference hall (CB70) 4 Conference hall (CB70) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CB70) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 95 m² · 70 kishi 2 000 000 so'm / soat" [ref=e279] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cb70
+          - generic [ref=e280]:
+            - generic [ref=e281]:
+              - img "Conference hall (CB70) 1" [ref=e283]
+              - img "Conference hall (CB70) 2" [ref=e285]
+              - img "Conference hall (CB70) 3" [ref=e287]
+              - img "Conference hall (CB70) 4" [ref=e289]
+              - img "Conference hall (CB70) 5" [ref=e291]
+            - button "Oldingi rasm" [ref=e292]:
+              - img [ref=e293]
+            - button "Keyingi rasm" [ref=e295]:
+              - img [ref=e296]
+            - button "Sevimlilarga qo'shish" [ref=e304]:
+              - img [ref=e305]
+          - generic [ref=e307]:
+            - heading "Conference hall (CB70)" [level=3] [ref=e308]
+            - generic [ref=e309]:
+              - img [ref=e310]
+              - generic [ref=e313]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e314]:
+              - img [ref=e315]
+              - text: 95 m²
+              - generic [ref=e320]: ·
+              - img [ref=e321]
+              - text: 70 kishi
+            - generic [ref=e326]:
+              - generic [ref=e327]:
+                - generic [ref=e328]: 2 000 000
+                - generic [ref=e329]: so'm / soat
+              - img [ref=e330]
+        - link "Conference hall (CS135) 1 Conference hall (CS135) 2 Conference hall (CS135) 3 Conference hall (CS135) 4 Conference hall (CS135) 5 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference hall (CS135) Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126 145 m² · 135 kishi 2 325 000 so'm / soat" [ref=e333] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-cs135
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - img "Conference hall (CS135) 1" [ref=e337]
+              - img "Conference hall (CS135) 2" [ref=e339]
+              - img "Conference hall (CS135) 3" [ref=e341]
+              - img "Conference hall (CS135) 4" [ref=e343]
+              - img "Conference hall (CS135) 5" [ref=e345]
+            - button "Oldingi rasm" [ref=e346]:
+              - img [ref=e347]
+            - button "Keyingi rasm" [ref=e349]:
+              - img [ref=e350]
+            - button "Sevimlilarga qo'shish" [ref=e358]:
+              - img [ref=e359]
+          - generic [ref=e361]:
+            - heading "Conference hall (CS135)" [level=3] [ref=e362]
+            - generic [ref=e363]:
+              - img [ref=e364]
+              - generic [ref=e367]: Toshkent sh., Yakkasaroy tumani, kichik Beshyog'och ko'chasi, 126
+            - generic [ref=e368]:
+              - img [ref=e369]
+              - text: 145 m²
+              - generic [ref=e374]: ·
+              - img [ref=e375]
+              - text: 135 kishi
+            - generic [ref=e380]:
+              - generic [ref=e381]:
+                - generic [ref=e382]: 2 325 000
+                - generic [ref=e383]: so'm / soat
+              - img [ref=e384]
+        - link "Conference Hall Prime (OV50) 1 Conference Hall Prime (OV50) 2 Conference Hall Prime (OV50) 3 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall Prime (OV50) Toshkent sh., Mirzo Ulug'bek tumani, Milliy bog' ko‘chasi, 80/4 60 m² · 50 kishi 750 000 so'm / soat" [ref=e387] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-prime-ov50
+          - generic [ref=e388]:
+            - generic [ref=e389]:
+              - img "Conference Hall Prime (OV50) 1" [ref=e391]
+              - img "Conference Hall Prime (OV50) 2" [ref=e393]
+              - img "Conference Hall Prime (OV50) 3" [ref=e395]
+            - button "Oldingi rasm" [ref=e396]:
+              - img [ref=e397]
+            - button "Keyingi rasm" [ref=e399]:
+              - img [ref=e400]
+            - button "Sevimlilarga qo'shish" [ref=e406]:
+              - img [ref=e407]
+          - generic [ref=e409]:
+            - heading "Conference Hall Prime (OV50)" [level=3] [ref=e410]
+            - generic [ref=e411]:
+              - img [ref=e412]
+              - generic [ref=e415]: Toshkent sh., Mirzo Ulug'bek tumani, Milliy bog' ko‘chasi, 80/4
+            - generic [ref=e416]:
+              - img [ref=e417]
+              - text: 60 m²
+              - generic [ref=e422]: ·
+              - img [ref=e423]
+              - text: 50 kishi
+            - generic [ref=e428]:
+              - generic [ref=e429]:
+                - generic [ref=e430]: 750 000
+                - generic [ref=e431]: so'm / soat
+              - img [ref=e432]
+        - link "Conference Hall (TTS22) Sevimlilarga qo'shish Conference Hall (TTS22) Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40 40 m² · 22 kishi 550 000 so'm / soat" [ref=e435] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-tts22
+          - generic [ref=e436]:
+            - img "Conference Hall (TTS22)" [ref=e438]
+            - button "Sevimlilarga qo'shish" [ref=e439]:
+              - img [ref=e440]
+          - generic [ref=e442]:
+            - heading "Conference Hall (TTS22)" [level=3] [ref=e443]
+            - generic [ref=e444]:
+              - img [ref=e445]
+              - generic [ref=e448]: Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40
+            - generic [ref=e449]:
+              - img [ref=e450]
+              - text: 40 m²
+              - generic [ref=e455]: ·
+              - img [ref=e456]
+              - text: 22 kishi
+            - generic [ref=e461]:
+              - generic [ref=e462]:
+                - generic [ref=e463]: 550 000
+                - generic [ref=e464]: so'm / soat
+              - img [ref=e465]
+        - link "Conference Hall (TTA80) 1 Conference Hall (TTA80) 2 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall (TTA80) Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40 80 m² · 80 kishi 825 000 so'm / soat" [ref=e468] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-tta80
+          - generic [ref=e469]:
+            - generic [ref=e470]:
+              - img "Conference Hall (TTA80) 1" [ref=e472]
+              - img "Conference Hall (TTA80) 2" [ref=e474]
+            - button "Oldingi rasm" [ref=e475]:
+              - img [ref=e476]
+            - button "Keyingi rasm" [ref=e478]:
+              - img [ref=e479]
+            - button "Sevimlilarga qo'shish" [ref=e484]:
+              - img [ref=e485]
+          - generic [ref=e487]:
+            - heading "Conference Hall (TTA80)" [level=3] [ref=e488]
+            - generic [ref=e489]:
+              - img [ref=e490]
+              - generic [ref=e493]: Toshkent sh, Yakkasaroy tumani, kichik Beshyog'och, 40
+            - generic [ref=e494]:
+              - img [ref=e495]
+              - text: 80 m²
+              - generic [ref=e500]: ·
+              - img [ref=e501]
+              - text: 80 kishi
+            - generic [ref=e506]:
+              - generic [ref=e507]:
+                - generic [ref=e508]: 825 000
+                - generic [ref=e509]: so'm / soat
+              - img [ref=e510]
+        - link "Conference Zone (KP50) 1 Sevimlilarga qo'shish Conference Zone (KP50) г. Ташкент, Юнусабадский район, ул. Майкурган, д. 62 А 60 m² · 50 kishi 625 000 so'm / soat" [ref=e513] [cursor=pointer]:
+          - /url: /uz/joylar/conference-zone-kp50
+          - generic [ref=e514]:
+            - img "Conference Zone (KP50) 1" [ref=e517]
+            - button "Sevimlilarga qo'shish" [ref=e518]:
+              - img [ref=e519]
+          - generic [ref=e521]:
+            - heading "Conference Zone (KP50)" [level=3] [ref=e522]
+            - generic [ref=e523]:
+              - img [ref=e524]
+              - generic [ref=e527]: г. Ташкент, Юнусабадский район, ул. Майкурган, д. 62 А
+            - generic [ref=e528]:
+              - img [ref=e529]
+              - text: 60 m²
+              - generic [ref=e534]: ·
+              - img [ref=e535]
+              - text: 50 kishi
+            - generic [ref=e540]:
+              - generic [ref=e541]:
+                - generic [ref=e542]: 625 000
+                - generic [ref=e543]: so'm / soat
+              - img [ref=e544]
+        - link "Waves Conference Hall (TE60) 1 Sevimlilarga qo'shish Waves Conference Hall (TE60) Toshkent sh., Yunusobod tumani, Xushnavo ko'chasi, 13 70 m² · 60 kishi 450 000 so'm / soat" [ref=e547] [cursor=pointer]:
+          - /url: /uz/joylar/waves-conference-hall-te60
+          - generic [ref=e548]:
+            - img "Waves Conference Hall (TE60) 1" [ref=e551]
+            - button "Sevimlilarga qo'shish" [ref=e552]:
+              - img [ref=e553]
+          - generic [ref=e555]:
+            - heading "Waves Conference Hall (TE60)" [level=3] [ref=e556]
+            - generic [ref=e557]:
+              - img [ref=e558]
+              - generic [ref=e561]: Toshkent sh., Yunusobod tumani, Xushnavo ko'chasi, 13
+            - generic [ref=e562]:
+              - img [ref=e563]
+              - text: 70 m²
+              - generic [ref=e568]: ·
+              - img [ref=e569]
+              - text: 60 kishi
+            - generic [ref=e574]:
+              - generic [ref=e575]:
+                - generic [ref=e576]: 450 000
+                - generic [ref=e577]: so'm / soat
+              - img [ref=e578]
+        - link "Conference Hall (PB67) 1 Conference Hall (PB67) 2 Conference Hall (PB67) 3 Oldingi rasm Keyingi rasm Sevimlilarga qo'shish Conference Hall (PB67) Toshkent sh. Yashnobod tumani, Votkina ko'chasi, 119 90 m² · 67 kishi 375 000 so'm / soat" [ref=e581] [cursor=pointer]:
+          - /url: /uz/joylar/conference-hall-pb67
+          - generic [ref=e582]:
+            - generic [ref=e583]:
+              - img "Conference Hall (PB67) 1" [ref=e585]
+              - img "Conference Hall (PB67) 2" [ref=e587]
+              - img "Conference Hall (PB67) 3" [ref=e589]
+            - button "Oldingi rasm" [ref=e590]:
+              - img [ref=e591]
+            - button "Keyingi rasm" [ref=e593]:
+              - img [ref=e594]
+            - button "Sevimlilarga qo'shish" [ref=e600]:
+              - img [ref=e601]
+          - generic [ref=e603]:
+            - heading "Conference Hall (PB67)" [level=3] [ref=e604]
+            - generic [ref=e605]:
+              - img [ref=e606]
+              - generic [ref=e609]: Toshkent sh. Yashnobod tumani, Votkina ko'chasi, 119
+            - generic [ref=e610]:
+              - img [ref=e611]
+              - text: 90 m²
+              - generic [ref=e616]: ·
+              - img [ref=e617]
+              - text: 67 kishi
+            - generic [ref=e622]:
+              - generic [ref=e623]:
+                - generic [ref=e624]: 375 000
+                - generic [ref=e625]: so'm / soat
+              - img [ref=e626]
+      - navigation "Sahifalash" [ref=e629]:
+        - generic [ref=e630]:
+          - button "Oldingi sahifa" [disabled] [ref=e631]:
+            - img [ref=e632]
+            - generic [ref=e634]: Oldingi
+          - button "Sahifa 1" [ref=e635] [cursor=pointer]: "1"
+          - button "Sahifa 2" [ref=e636] [cursor=pointer]: "2"
+          - button "Sahifa 3" [ref=e637] [cursor=pointer]: "3"
+          - button "Sahifa 4" [ref=e638] [cursor=pointer]: "4"
+          - button "Sahifa 5" [ref=e639] [cursor=pointer]: "5"
+          - button "Sahifa 6" [ref=e640] [cursor=pointer]: "6"
+          - button "Keyingi sahifa" [ref=e641] [cursor=pointer]:
+            - generic [ref=e642]: Keyingi
+            - img [ref=e643]
+    - generic [ref=e646]:
+      - generic [ref=e648]:
+        - region "Map" [ref=e649]
+        - generic [ref=e650]:
+          - generic [ref=e688]:
+            - generic:
+              - generic:
+                - link "625 ming" [ref=e692] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-cb12
+                  - generic [ref=e693]: 625 ming
+                - link "1,5 mln" [ref=e697] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-ct36
+                  - generic [ref=e698]: 1,5 mln
+                - link "1,5 mln" [ref=e702] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-cb42
+                  - generic [ref=e703]: 1,5 mln
+                - link "3,3 mln" [ref=e707] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-cgb210
+                  - generic [ref=e708]: 3,3 mln
+                - link "2 mln" [ref=e712] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-cb70
+                  - generic [ref=e713]: 2 mln
+                - link "2,3 mln" [ref=e717] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-cs135
+                  - generic [ref=e718]: 2,3 mln
+                - link "750 ming" [ref=e722] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-prime-ov50
+                  - generic [ref=e723]: 750 ming
+                - link "550 ming" [ref=e727] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-tts22
+                  - generic [ref=e728]: 550 ming
+                - link "825 ming" [ref=e732] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-tta80
+                  - generic [ref=e733]: 825 ming
+                - link "625 ming" [ref=e737] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-zone-kp50
+                  - generic [ref=e738]: 625 ming
+                - link "450 ming" [ref=e742] [cursor=pointer]:
+                  - /url: /uz/joylar/waves-conference-hall-te60
+                  - generic [ref=e743]: 450 ming
+                - link "375 ming" [ref=e747] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-pb67
+                  - generic [ref=e748]: 375 ming
+                - link "750 ming" [ref=e752] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-prime-mh70
+                  - generic [ref=e753]: 750 ming
+                - link "1 mln" [ref=e757] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-prime-mh130
+                  - generic [ref=e758]: 1 mln
+                - link "375 ming" [ref=e762] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-si80
+                  - generic [ref=e763]: 375 ming
+                - link "500 ming" [ref=e767] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-gd40
+                  - generic [ref=e768]: 500 ming
+                - link "875 ming" [ref=e772] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-gd100
+                  - generic [ref=e773]: 875 ming
+                - link "600 ming" [ref=e777] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-ra20
+                  - generic [ref=e778]: 600 ming
+                - link "300 ming" [ref=e782] [cursor=pointer]:
+                  - /url: /uz/joylar/meeting-room-ach30
+                  - generic [ref=e783]: 300 ming
+                - link "600 ming" [ref=e787] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-rx90
+                  - generic [ref=e788]: 600 ming
+                - link "800 ming" [ref=e792] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-rs50-1
+                  - generic [ref=e793]: 800 ming
+                - link "1,5 mln" [ref=e797] [cursor=pointer]:
+                  - /url: /uz/joylar/osman-conference-hall-ry150
+                  - generic [ref=e798]: 1,5 mln
+                - link "700 ming" [ref=e802] [cursor=pointer]:
+                  - /url: /uz/joylar/business-conference-hall-ve40
+                  - generic [ref=e803]: 700 ming
+                - link "400 ming" [ref=e807] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-sr50
+                  - generic [ref=e808]: 400 ming
+                - link "400 ming" [ref=e812] [cursor=pointer]:
+                  - /url: /uz/joylar/meeting-room-nv16
+                  - generic [ref=e813]: 400 ming
+                - link "500 ming" [ref=e817] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-nv50
+                  - generic [ref=e818]: 500 ming
+                - link "600 ming" [ref=e822] [cursor=pointer]:
+                  - /url: /uz/joylar/summit-meeting-room-in30
+                  - generic [ref=e823]: 600 ming
+                - link "1 mln" [ref=e827] [cursor=pointer]:
+                  - /url: /uz/joylar/inspiration-hall-in150
+                  - generic [ref=e828]: 1 mln
+                - link "600 ming" [ref=e832] [cursor=pointer]:
+                  - /url: /uz/joylar/sharq-fm8
+                  - generic [ref=e833]: 600 ming
+                - link "500 ming" [ref=e837] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-kp80
+                  - generic [ref=e838]: 500 ming
+                - link "1,8 mln" [ref=e842] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-fm28
+                  - generic [ref=e843]: 1,8 mln
+                - link "1,8 mln" [ref=e847] [cursor=pointer]:
+                  - /url: /uz/joylar/lecture-hall-fm100
+                  - generic [ref=e848]: 1,8 mln
+                - link "500 ming" [ref=e852] [cursor=pointer]:
+                  - /url: /uz/joylar/edison-md24
+                  - generic [ref=e853]: 500 ming
+                - link "500 ming" [ref=e857] [cursor=pointer]:
+                  - /url: /uz/joylar/einstein-md24
+                  - generic [ref=e858]: 500 ming
+                - link "500 ming" [ref=e862] [cursor=pointer]:
+                  - /url: /uz/joylar/tesla-md24
+                  - generic [ref=e863]: 500 ming
+                - link "900 ming" [ref=e867] [cursor=pointer]:
+                  - /url: /uz/joylar/beruniy-md50
+                  - generic [ref=e868]: 900 ming
+                - link "1,5 mln" [ref=e872] [cursor=pointer]:
+                  - /url: /uz/joylar/davinchi-md188
+                  - generic [ref=e873]: 1,5 mln
+                - link "500 ming" [ref=e877] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-bq100
+                  - generic [ref=e878]: 500 ming
+                - link "1 mln" [ref=e882] [cursor=pointer]:
+                  - /url: /uz/joylar/shakhrisabz-iq60
+                  - generic [ref=e883]: 1 mln
+                - link "500 ming" [ref=e887] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-aa100
+                  - generic [ref=e888]: 500 ming
+                - link "300 ming" [ref=e892] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-aa50
+                  - generic [ref=e893]: 300 ming
+                - link "1,6 mln" [ref=e897] [cursor=pointer]:
+                  - /url: /uz/joylar/baqqol-iq200
+                  - generic [ref=e898]: 1,6 mln
+                - link "800 ming" [ref=e902] [cursor=pointer]:
+                  - /url: /uz/joylar/premium-konferensiya-zali-vc70
+                  - generic [ref=e903]: 800 ming
+                - link "700 ming" [ref=e907] [cursor=pointer]:
+                  - /url: /uz/joylar/continental-hall-bt100
+                  - generic [ref=e908]: 700 ming
+                - link "500 ming" [ref=e912] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-ex150
+                  - generic [ref=e913]: 500 ming
+                - link "1,5 mln" [ref=e917] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-fr150
+                  - generic [ref=e918]: 1,5 mln
+                - link "1,4 mln" [ref=e922] [cursor=pointer]:
+                  - /url: /uz/joylar/silk-road-pm220
+                  - generic [ref=e923]: 1,4 mln
+                - link "8 mln" [ref=e927] [cursor=pointer]:
+                  - /url: /uz/joylar/yangi-toshkent-conference-hall-tc400
+                  - generic [ref=e928]: 8 mln
+                - link "810 ming" [ref=e932] [cursor=pointer]:
+                  - /url: /uz/joylar/tashkent-hall-cp60
+                  - generic [ref=e933]: 810 ming
+                - link "540 ming" [ref=e937] [cursor=pointer]:
+                  - /url: /uz/joylar/marrakesh-hall-cp40
+                  - generic [ref=e938]: 540 ming
+                - link "1,6 mln" [ref=e942] [cursor=pointer]:
+                  - /url: /uz/joylar/grand-ballroom-hall-cp380
+                  - generic [ref=e943]: 1,6 mln
+                - link "200 ming" [ref=e947] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-meeting-hall-bukhara-rz30
+                  - generic [ref=e948]: 200 ming
+                - link "350 ming" [ref=e952] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-hall-samarkand-rz100
+                  - generic [ref=e953]: 350 ming
+                - link "1 mln" [ref=e957] [cursor=pointer]:
+                  - /url: /uz/joylar/summit-hall-cs80
+                  - generic [ref=e958]: 1 mln
+                - link "800 ming" [ref=e962] [cursor=pointer]:
+                  - /url: /uz/joylar/main-room-idu80
+                  - generic [ref=e963]: 800 ming
+                - link "700 ming" [ref=e967] [cursor=pointer]:
+                  - /url: /uz/joylar/learning-hub-idu60
+                  - generic [ref=e968]: 700 ming
+                - link "700 ming" [ref=e972] [cursor=pointer]:
+                  - /url: /uz/joylar/second-hall-idu60
+                  - generic [ref=e973]: 700 ming
+                - link "700 ming" [ref=e977] [cursor=pointer]:
+                  - /url: /uz/joylar/diplomat-university-du170
+                  - generic [ref=e978]: 700 ming
+                - link "500 ming" [ref=e982] [cursor=pointer]:
+                  - /url: /uz/joylar/training-room-em48
+                  - generic [ref=e983]: 500 ming
+                - link "300 ming" [ref=e987] [cursor=pointer]:
+                  - /url: /uz/joylar/classroom-em30
+                  - generic [ref=e988]: 300 ming
+                - link "700 ming" [ref=e992] [cursor=pointer]:
+                  - /url: /uz/joylar/teaching-room-em100
+                  - generic [ref=e993]: 700 ming
+                - link "700 ming" [ref=e997] [cursor=pointer]:
+                  - /url: /uz/joylar/lecture-room-em120
+                  - generic [ref=e998]: 700 ming
+                - link "700 ming" [ref=e1002] [cursor=pointer]:
+                  - /url: /uz/joylar/conference-zone-em80
+                  - generic [ref=e1003]: 700 ming
+                - link "1,2 mln" [ref=e1007] [cursor=pointer]:
+                  - /url: /uz/joylar/event-zone-vip-em200
+                  - generic [ref=e1008]: 1,2 mln
+                - link "1,3 mln" [ref=e1012] [cursor=pointer]:
+                  - /url: /uz/joylar/event-zone-em250
+                  - generic [ref=e1013]: 1,3 mln
+                - link "300 ming" [ref=e1017] [cursor=pointer]:
+                  - /url: /uz/joylar/seminar-room-em25
+                  - generic [ref=e1018]: 300 ming
+                - link "1,7 mln" [ref=e1022] [cursor=pointer]:
+                  - /url: /uz/joylar/event-zone-premium-em200
+                  - generic [ref=e1023]: 1,7 mln
+          - iframe [ref=e1025]:
+            
+      - generic:
+        - generic:
+          - generic: Toshkent
+          - generic: 67 joy
+      - generic [ref=e1026]:
+        - generic [ref=e1027]:
+          - button "Kattalashtirish" [ref=e1028] [cursor=pointer]:
+            - img [ref=e1029]
+          - button "Kichraytirish" [ref=e1031] [cursor=pointer]:
+            - img [ref=e1032]
+        - button "Hammasini ko'rsatish" [ref=e1033] [cursor=pointer]:
+          - img [ref=e1034]
+  - contentinfo [ref=e1036]:
+    - generic [ref=e1037]:
+      - generic [ref=e1038]:
+        - generic [ref=e1039]:
+          - link "getspace" [ref=e1040] [cursor=pointer]:
+            - /url: /uz
+            - generic [ref=e1041]: getspace
+          - paragraph [ref=e1042]: Toshkentda tadbir joylarini topish va bron qilish platformasi.
+        - generic [ref=e1043]:
+          - generic [ref=e1044]:
+            - link "hello@getspace.uz" [ref=e1045] [cursor=pointer]:
+              - /url: mailto:hello@getspace.uz
+            - link "+998 77 060 90 90" [ref=e1046] [cursor=pointer]:
+              - /url: tel:+998770609090
+          - generic [ref=e1047]:
+            - link "Telegram" [ref=e1048] [cursor=pointer]:
+              - /url: https://t.me/getspace_uz
+              - img [ref=e1049]
+            - link "Instagram" [ref=e1051] [cursor=pointer]:
+              - /url: https://instagram.com/getspace.uz
+              - img [ref=e1052]
+      - generic [ref=e1055]:
+        - generic [ref=e1056]: © 2026 getspace.uz
+        - generic [ref=e1057]: Toshkent, O'zbekiston
+  - alert [ref=e1058]

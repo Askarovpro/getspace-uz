@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e6]
+        - text: Admin kirish
+      - heading "Admin panelga kirish" [level=1] [ref=e10]
+      - paragraph [ref=e11]: Bazani sozlashda yaratilgan admin login ma'lumotlaridan foydalaning.
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: Email
+        - generic [ref=e15]:
+          - img [ref=e16]
+          - textbox "admin@getspace.uz" [ref=e19]
+      - generic [ref=e20]:
+        - generic [ref=e21]: Parol
+        - generic [ref=e22]:
+          - img [ref=e23]
+          - textbox "Parolni kiriting" [ref=e27]
+          - button [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+      - button "Kirish" [ref=e32] [cursor=pointer]
+    - link "Saytga qaytish" [ref=e34] [cursor=pointer]:
+      - /url: /uz
+  - alert [ref=e35]

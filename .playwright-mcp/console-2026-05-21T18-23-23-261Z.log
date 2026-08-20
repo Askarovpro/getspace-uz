@@ -1,0 +1,8 @@
+[     196ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at rX (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:46254)
+    at iu (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:97295)
+    at sd (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:137985)
+    at https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:132871
+    at se (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:132972)
+    at s$ (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:159536)
+    at MessagePort.O (https://getspace.uz/_next/static/chunks/0rmy7eh~6r1ak.js:1:7701)

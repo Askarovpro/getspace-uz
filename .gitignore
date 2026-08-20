@@ -1,0 +1,11 @@
+.next/
+node_modules/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+public/uploads/*
+!public/uploads/.gitkeep
+CLAUDE.md
+*.xlsx
+/*.png
